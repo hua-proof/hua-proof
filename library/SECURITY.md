@@ -1,6 +1,6 @@
 **English** · [Français](SECURITY.fr.md)
 
-# Security boundaries — release candidate 0.5.0-rc.0
+# Security boundaries — release candidate 0.5.0-rc.1
 
 ## What a proof establishes, and what it does not
 

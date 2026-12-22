@@ -55,7 +55,7 @@ In your `Cargo.toml`:
 
 ```toml
 [dependencies]
-hua_proof = "0.5.0-rc.0"
+hua_proof = "0.5.0-rc.1"
 ```
 
 On Windows, if compilation fails because of paths that are too long, specify a short build folder, for example `set CARGO_TARGET_DIR=C:\hua-proof\target-rust`.

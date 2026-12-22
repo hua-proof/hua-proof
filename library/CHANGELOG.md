@@ -4,6 +4,18 @@
 
 Every released version is listed here, the most recent first, with what changes for those who use the library. Version numbers follow semantic versioning: before 1.0.0, a new minor version may change the interface.
 
+## 0.5.0-rc.1
+
+Second release candidate. Nothing changes in the format of the proofs, of the store or of the journal: both candidates read each other.
+
+- A guide for AI agents and coding assistants, [AGENTS.md](AGENTS.md), shipped in the package: when to use the library and when not to, ten rules that are easy to get wrong, four complete recipes that the test suite runs, the default values and their bounds.
+- Every exported function is described in the type declarations (`index.d.ts`, `browser.d.ts`).
+- A value refused before any verification now says the rule: the body (bytes, from 1 to 65,536), an identifier, a lifetime (with the value received and the bounds), the SHA-256 of a file (base64url, 43 characters, not hexadecimal).
+- The journal line of an accepted verdict carries the reason the caller receives (`verified_with_fresh_trust`, `artifact_bytes_match_trusted_publisher`, `device_signed_media_bytes`, and the reasons of the planned switch-over) instead of `verified`. A program that filtered accepted journal lines on the reason `verified` in managed mode must use the new words; `status` is unchanged.
+- The example `linked-systems` reads the right journal line and prints `true`.
+- The Rust port declares the version it really needs, Rust 1.88.
+- The installation note says what npm answers on a Node.js older than 24.24, next to the command.
+
 ## 0.5.0-rc.0
 
 First release candidate.

@@ -71,7 +71,7 @@ python -m venv .venv
 
 (On Linux or macOS: `.venv/bin/python` instead of `.venv\Scripts\python`, here and in every command below.)
 
-To use this port from your own project, install it from PyPI: `pip install hua-proof==0.5.0rc0` (a release candidate is
+To use this port from your own project, install it from PyPI: `pip install hua-proof==0.5.0rc1` (a release candidate is
 installed only when its version is given). After that, `import hua_proof` works.
 
 ## Usage example

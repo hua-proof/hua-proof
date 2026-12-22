@@ -75,7 +75,7 @@ sont rejoués par les essais de ce port et donnent les mêmes réponses que l'im
 Ajouter le paquet à votre projet :
 
 ```bash
-dotnet add package HuaProof --version 0.5.0-rc.0
+dotnet add package HuaProof --version 0.5.0-rc.1
 ```
 
 Par défaut, les sorties de compilation vont dans `ports/csharp/artifacts`. Sous Windows, choisissez un

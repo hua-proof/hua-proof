@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-# HUA Proof — verifiable identity library — release candidate 0.5.0-rc.0
+# HUA Proof — verifiable identity library — release candidate 0.5.0-rc.1
 
 A library for **any system that must know who it is talking to**. Two linked systems verify each other: a control centre and a machine, a server and a phone, an application and a sensor, a service and an agent. Each keeps its own key, preferably inside a physical object: the secure chip of an Android phone, a computer's TPM, an Apple device's Secure Enclave, a FIDO2 security key, a hardware security module (HSM). Neither takes a message at its word. Each checks who signed it, for whom, for what purpose and when, against the configuration it holds itself.
 
