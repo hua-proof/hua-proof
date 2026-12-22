@@ -1,0 +1,33 @@
+# Package card of the Python port. The version follows the reference library (0.5.0-rc.0, written 0.5.0rc0 by the
+# Python convention), and the dependency is the exact version the tests ran with (see requirements.txt).
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hua-proof"
+version = "0.5.0rc0"
+description = "Native Python port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Richard Kaboré" }]
+keywords = ["identity", "verification", "signature", "ed25519", "ml-dsa", "post-quantum", "trust"]
+dependencies = ["cryptography==51.0.1"]
+classifiers = [
+    # This line makes PyPI refuse any upload. It is removed in the commit that publishes the port.
+    "Private :: Do Not Upload",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+
+[project.urls]
+Homepage = "https://github.com/hua-proof/hua-proof/tree/main/ports/python"
+Repository = "https://github.com/hua-proof/hua-proof"
+Issues = "https://github.com/hua-proof/hua-proof/issues"
+
+[tool.setuptools]
+packages = ["hua_proof"]

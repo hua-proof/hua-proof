@@ -7,6 +7,10 @@ license = "Apache-2.0"
 authors = ["Richard Kaboré"]
 publish = false
 repository = "https://github.com/hua-proof/hua-proof"
+homepage = "https://github.com/hua-proof/hua-proof/tree/main/ports/rust"
+readme = "README.md"
+keywords = ["identity", "signature", "ed25519", "ml-dsa", "post-quantum"]
+categories = ["cryptography", "authentication"]
 description = "Native Rust port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
 
 [lib]

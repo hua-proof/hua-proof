@@ -43,6 +43,9 @@ try {
   for(const [name,version] of npm.values()) judge('npm',name,version,Object.keys((await fetchJson('https://registry.npmjs.org/'+name.replace('/','%2f'))).versions));
   for(const m of read('../../ports/python/requirements.txt').matchAll(/^([A-Za-z0-9_.-]+)==([0-9][^\s\\;]*)/gm))
     judge('PyPI',m[1],m[2],Object.entries((await fetchJson(`https://pypi.org/pypi/${m[1]}/json`)).releases).filter(([,files])=>files.length&&!files.every(f=>f.yanked)).map(([v])=>v));
+  // The tool that builds the Python package is pinned in the package card.
+  for(const m of read('../../ports/python/pyproject.toml').match(/^requires = \[(.*)\]$/m)[1].matchAll(/"([A-Za-z0-9_.-]+)==([0-9][^"]*)"/g))
+    judge('PyPI',m[1],m[2],Object.entries((await fetchJson(`https://pypi.org/pypi/${m[1]}/json`)).releases).filter(([,files])=>files.length&&!files.every(f=>f.yanked)).map(([v])=>v));
   for(const m of read('../../ports/rust/Cargo.lock').matchAll(/\[\[package\]\]\s+name = "([^"]+)"\s+version = "([^"]+)"\s+source = "registry/g)) {
     judge('crates.io',m[1],m[2],(await fetchJson('https://crates.io/api/v1/crates/'+m[1])).versions.filter(v=>!v.yanked).map(v=>v.num));
     await new Promise(r=>setTimeout(r,1000));   // crates.io asks for at most one request per second

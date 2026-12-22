@@ -18,9 +18,15 @@ function tree(t,files) {
 const check=(dir,...more)=>spawnSync(process.execPath,[tool,dir,...more],{encoding:'utf8'});
 
 test('a clean tree passes',t=>{
-  const r=check(tree(t,{'README.md':'# Clean\nContact: noreply@example.com\n','src/a.mjs':'export const a=1;\n'}));
+  // A test project that is never packed and a module version written after "@" are not private traces.
+  const r=check(tree(t,{'README.md':'# Clean\nContact: noreply@example.com\ngo get example.com/x/ports/go@v0.5.0-rc.0\n','src/a.mjs':'export const a=1;\n',
+    'tests/Lib.Tests.csproj':'<IsPackable>'+'false</IsPackable>\n'}));
   assert.equal(r.status,0,r.stdout);
-  assert.match(r.stdout,/6 files checked.*0 finding/);
+  assert.match(r.stdout,/7 files checked.*0 finding/);
+  // A vector file has lines of several hundred thousand characters: the gate reads them in seconds, not minutes.
+  const started=Date.now(), long=check(tree(t,{'vectors.json':'{"token": "'+'eyJhbGciOiJFZDI1NTE5'.repeat(30000)+'"}\n'}));
+  assert.equal(long.status,0,long.stdout);
+  assert.ok(Date.now()-started<30_000,'a line of 600 000 characters took '+(Date.now()-started)+' ms');
 });
 test('every kind of private trace is refused',t=>{
   const drive='C:'+'\\Users\\someone\\project\\file.txt', home='/ho'+'me/someone/project/';
@@ -34,8 +40,12 @@ test('every kind of private trace is refused',t=>{
     'c.md':['# Lib — private'+' candidate 1.0','private-stage wording'],
     'package.json':['{\n  "private"'+': true\n}','package marked private'],
     'Cargo.toml':['publish '+'= false','package marked unpublishable'],
+    'pyproject.toml':['classifiers = [\n    "Private :: '+'Do Not Upload",\n]','package marked unpublishable'],
+    'Lib.csproj':['<PackageId>Lib</PackageId>\n<IsPackable>'+'false</IsPackable>','package marked unpublishable'],
     'd.md':['Report to the project'+' owner','private-stage wording'],
     'e.md':['write to someone'+'@corp.io','e-mail address not declared as public'],
+    // An address hidden at the end of a very long line is still found.
+    'long.json':['"'+'eyJhbGciOiJFZDI1NTE5'.repeat(15000)+'" someone'+'@corp.io','e-mail address not declared as public'],
     'f.mjs':['// TO'+'DO later','unfinished-work marker'],
     'g.mjs':['che'+'ck(tr'+'ue||ready);','guard neutralised by an interrupted mutation check'],
   };

@@ -52,15 +52,16 @@ npm install /path/to/hua-proof-<version>.tgz
 Five things to know before the first run:
 
 - **ES modules only.** Your files use `import` (set `"type": "module"` in your `package.json`, or name them `.mjs`). From a CommonJS file, `require('hua-proof')` fails; write `await import('hua-proof')` instead.
-- **A warning at start-up is expected.** Depending on its version, Node.js prints `ExperimentalWarning: SQLite is an experimental feature`: some versions still give that label to the built-in SQLite. Nothing is wrong; `node --no-warnings` hides it.
+- **A warning at start-up may appear.** Node.js 24.24.0 prints none. Another version may print `ExperimentalWarning: SQLite is an experimental feature`: it still gives that label to the built-in SQLite. Nothing is wrong; `node --no-warnings` hides it.
 - **An older Node.js is refused.** With Node.js older than 24.24, `npm install` only warns (`EBADENGINE`); the library then refuses to load and says which version it needs, instead of working by halves.
 - **TypeScript.** The types come with the package (`index.d.ts`, `browser.d.ts`). Your project also needs the Node.js types: `npm install --save-dev @types/node`, and `"types": ["node"]` in the `compilerOptions` of your `tsconfig.json` (recent versions of TypeScript no longer load them by themselves).
 - **Browser.** With a bundler, import `hua-proof/browser`. Without one, serve the file `node_modules/hua-proof/src/browser.mjs` as it is: it imports nothing.
 
-To check the installation, copy the example of section 1 below into a file and run it: it prints `move:station-3`. Three complete examples come with the package:
+To check the installation, copy the example of section 1 below into a file and run it: it prints `move:station-3`. Four complete examples come with the package:
 
 ```bash
 node node_modules/hua-proof/examples/getting-started.mjs    # enrollment and a verified message
+node node_modules/hua-proof/examples/tampering.mjs          # a damaged, a replayed and a forged command, each with its verdict
 node node_modules/hua-proof/examples/linked-systems.mjs     # control centre and machine: command, ack, firmware, revocation
 node node_modules/hua-proof/examples/migration.mjs          # switch-over from Ed25519 to ML-DSA-65
 ```

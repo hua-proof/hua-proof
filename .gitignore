@@ -5,6 +5,9 @@ __pycache__/
 .venv/
 target/
 artifacts/
+*.egg-info/
+ports/python/build/
+ports/python/dist/
 
 # Private working notes: never committed, never published.
 _prive/

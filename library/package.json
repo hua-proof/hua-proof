@@ -95,6 +95,7 @@
     "check:updates": "node tools/check-updates.mjs",
     "check:publication": "node tools/check-publication.mjs .. --allow-email contact@huaproof.org",
     "example": "node examples/getting-started.mjs",
+    "example:tampering": "node examples/tampering.mjs",
     "example:linked-systems": "node examples/linked-systems.mjs",
     "example:migration": "node examples/migration.mjs",
     "conformance": "node --no-warnings tools/verify-port-output.mjs ../ports/python/out/port-output.json ../ports/java/out/port-output.json ../ports/csharp/out/port-output.json ../ports/go/out/port-output.json ../ports/rust/out/port-output.json",

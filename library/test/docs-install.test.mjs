@@ -73,7 +73,7 @@ test('every file that a guide tells the reader to open inside the installed pack
 });
 test('the shipped examples import the library by its package name, so they run wherever it is installed',()=>{
   const examples=readdirSync(join(library,'examples')).filter(n=>n.endsWith('.mjs')&&!n.startsWith('.'));
-  assert.deepEqual(examples.sort(),['getting-started.mjs','linked-systems.mjs','migration.mjs']);
+  assert.deepEqual(examples.sort(),['getting-started.mjs','linked-systems.mjs','migration.mjs','tampering.mjs']);
   for(const name of examples) {
     const text=read(join(library,'examples',name));
     const specifiers=[...text.matchAll(/\bfrom\s*['"]([^'"]+)['"]/g),...text.matchAll(/\bimport\s*\(\s*['"]([^'"]+)['"]/g)].map(m=>m[1]);
@@ -159,7 +159,8 @@ test('a port guide that runs the reference implementation says to install its de
     const text=read(guide);
     assert.ok(/verify-port-output\.mjs/.test(text),unix(relative(root,guide))+' no longer shows the cross-check');
     assert.ok(text.includes('npm ci --ignore-scripts'),unix(relative(root,guide))+' runs the reference implementation without saying to install its dependencies');
-    assert.ok(/not published|pas encore publié/.test(text),unix(relative(root,guide))+' does not say how to use the port before it is published');
+    // Before a port is published its guide says so and shows the way from the source; afterwards it shows the registry command.
+    assert.ok(/not published|pas encore publié|pip install hua-proof==|dotnet add package HuaProof --version |^hua_proof = "|go get github\.com\/hua-proof\/hua-proof\/ports\/go@v/m.test(text),unix(relative(root,guide))+' does not say how to use the port from another project');
   }
 });
 // An image is a link the other rules do not see: it is written in HTML, not in Markdown. A missing one shows as a

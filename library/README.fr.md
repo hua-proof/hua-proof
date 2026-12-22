@@ -52,15 +52,16 @@ npm install /path/to/hua-proof-<version>.tgz
 Cinq choses à savoir avant le premier lancement :
 
 - **Modules ES uniquement.** Vos fichiers utilisent `import` (mettre `"type": "module"` dans votre `package.json`, ou les nommer `.mjs`). Depuis un fichier CommonJS, `require('hua-proof')` échoue ; écrire `await import('hua-proof')` à la place.
-- **Un avertissement au démarrage est normal.** Selon sa version, Node.js affiche `ExperimentalWarning: SQLite is an experimental feature` : certaines versions donnent encore cette étiquette à la base SQLite intégrée. Rien n'est cassé ; `node --no-warnings` le masque.
+- **Un avertissement au démarrage peut apparaître.** Node.js 24.24.0 n'en affiche aucun. Une autre version peut afficher `ExperimentalWarning: SQLite is an experimental feature` : elle donne encore cette étiquette à la base SQLite intégrée. Rien n'est cassé ; `node --no-warnings` le masque.
 - **Un Node.js plus ancien est refusé.** Avec un Node.js plus ancien que 24.24, `npm install` ne fait qu'avertir (`EBADENGINE`) ; la bibliothèque refuse ensuite de se charger et dit quelle version il lui faut, au lieu de marcher à moitié.
 - **TypeScript.** Les types sont livrés avec le paquet (`index.d.ts`, `browser.d.ts`). Votre projet a aussi besoin des types de Node.js : `npm install --save-dev @types/node`, et `"types": ["node"]` dans les `compilerOptions` de votre `tsconfig.json` (les versions récentes de TypeScript ne les chargent plus d'elles-mêmes).
 - **Navigateur.** Avec un outil d'assemblage, importer `hua-proof/browser`. Sans, servir tel quel le fichier `node_modules/hua-proof/src/browser.mjs` : il n'importe rien.
 
-Pour contrôler l'installation, copier l'exemple de la section 1 ci-dessous dans un fichier et le lancer : il affiche `move:station-3`. Trois exemples complets sont livrés avec le paquet :
+Pour contrôler l'installation, copier l'exemple de la section 1 ci-dessous dans un fichier et le lancer : il affiche `move:station-3`. Quatre exemples complets sont livrés avec le paquet :
 
 ```bash
 node node_modules/hua-proof/examples/getting-started.mjs    # enrollment and a verified message
+node node_modules/hua-proof/examples/tampering.mjs          # a damaged, a replayed and a forged command, each with its verdict
 node node_modules/hua-proof/examples/linked-systems.mjs     # control centre and machine: command, ack, firmware, revocation
 node node_modules/hua-proof/examples/migration.mjs          # switch-over from Ed25519 to ML-DSA-65
 ```

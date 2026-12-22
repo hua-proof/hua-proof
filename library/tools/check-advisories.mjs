@@ -18,6 +18,7 @@ for(const line of read('../../ports/go/go.sum').split('\n')) {
 }
 for(const m of read('../../ports/rust/Cargo.lock').matchAll(/\[\[package\]\]\s+name = "([^"]+)"\s+version = "([^"]+)"/g)) add('crates.io',m[1],m[2]);
 for(const m of read('../../ports/python/requirements.txt').matchAll(/^([A-Za-z0-9_.-]+)==([0-9][^\s\\]*)/gm)) add('PyPI',m[1],m[2]);
+for(const m of read('../../ports/python/pyproject.toml').match(/^requires = \[(.*)\]$/m)[1].matchAll(/"([A-Za-z0-9_.-]+)==([0-9][^"]*)"/g)) add('PyPI',m[1],m[2]);
 for(const project of ['src/HuaProof/HuaProof.csproj','tests/HuaProof.Tests.csproj'])
   for(const m of read('../../ports/csharp/'+project).matchAll(/PackageReference Include="([^"]+)" Version="\[?([^"\]]+)\]?"/g)) add('NuGet',m[1],m[2]);
 const bouncy=/bcprov-jdk18on-([0-9.]+)\.jar/.exec(read('../../ports/java/build.sh'));

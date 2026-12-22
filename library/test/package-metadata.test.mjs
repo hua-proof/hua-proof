@@ -23,3 +23,40 @@ test('the Rust, C# and Go cards name the same repository',()=>{
   for(const guide of ['README.md','README.fr.md'])
     assert.ok(read('../../ports/go/'+guide).includes('import huaproof "github.com/hua-proof/hua-proof/ports/go"'),guide);
 });
+
+// The three ports published on a registry (crates.io, PyPI, NuGet) each carry a lock that makes the registry or the
+// packing tool refuse, and a sentence in their guide that says the port is not published. Both change together.
+const LOCKS=[
+  ['rust','Cargo.toml',/^publish = false$/m,'not published on crates.io yet',"n'est pas encore publiée sur crates.io",v=>'hua_proof = "'+v+'"'],
+  ['python','pyproject.toml',new RegExp('^\\s*"Private :: '+'Do Not Upload",$','m'),'not published on PyPI yet',"n'est pas encore publié sur PyPI",v=>'pip install hua-proof=='+v.replace('-rc.','rc')],
+  ['csharp','src/HuaProof/HuaProof.csproj',new RegExp('<IsPackable>'+'false</IsPackable>'),'not published on NuGet yet',"n'est pas encore publié sur NuGet",v=>'dotnet add package HuaProof --version '+v],
+];
+test('each port guide says the port is not published exactly as long as its package card is locked',()=>{
+  const version=JSON.parse(read('../package.json')).version;
+  for(const [port,card,lock,english,french,install] of LOCKS) {
+    const locked=lock.test(read('../../ports/'+port+'/'+card));
+    for(const [guide,sentence] of [['README.md',english],['README.fr.md',french]]) {
+      const text=read('../../ports/'+port+'/'+guide);
+      assert.equal(text.includes(sentence),locked,port+'/'+guide+': the sentence "'+sentence+'" must be there while the card is locked, and gone once it is not');
+      // Once the lock is gone, the guide gives the command that installs this very version from the registry.
+      assert.equal(text.includes(install(version)),!locked,port+'/'+guide+': "'+install(version)+'" must be there once the card is unlocked, and only then');
+    }
+  }
+});
+test('the Rust, Python and C# cards carry the version of the library and what a registry page needs',()=>{
+  const version=JSON.parse(read('../package.json')).version;
+  const rust=read('../../ports/rust/Cargo.toml');
+  assert.match(rust,new RegExp('^version = "'+version.replaceAll('.','\\.')+'"$','m'));
+  for(const field of ['readme = "README.md"','license = "Apache-2.0"','keywords = [','categories = [','description = "']) assert.ok(rust.includes(field),'Cargo.toml: '+field);
+  // Python writes a release candidate without separators: 0.5.0-rc.0 is 0.5.0rc0.
+  const python=read('../../ports/python/pyproject.toml');
+  assert.match(python,new RegExp('^version = "'+version.replace('-rc.','rc').replaceAll('.','\\.')+'"$','m'));
+  for(const field of ['name = "hua-proof"','readme = "README.md"','license = "Apache-2.0"','license-files = ["LICENSE", "NOTICE"]','Repository = "'+REPOSITORY+'"','Issues = "'+REPOSITORY+'/issues"','packages = ["hua_proof"]'])
+    assert.ok(python.includes(field),'pyproject.toml: '+field);
+  // The card installs exactly the version of cryptography that the tests ran with.
+  const pinned=read('../../ports/python/requirements.txt').match(/^cryptography==([0-9.]+)/m)[1];
+  assert.match(python,new RegExp('^dependencies = \\["cryptography=='+pinned.replaceAll('.','\\.')+'"\\]$','m'));
+  const csharp=read('../../ports/csharp/src/HuaProof/HuaProof.csproj');
+  for(const field of ['<PackageId>HuaProof</PackageId>','<Version>'+version+'</Version>','<PackageReadmeFile>README.md</PackageReadmeFile>','<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>','<Description>','<PackageTags>'])
+    assert.ok(csharp.includes(field),'HuaProof.csproj: '+field);
+});
