@@ -1,0 +1,47 @@
+# Code scanning. GitHub's automatic setup cannot build the Java port (it has no Maven or Gradle file, see
+# ports/java/build.sh), so each language is configured here. Actions are pinned to an exact commit.
+name: CodeQL
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 4 * * 1'
+permissions:
+  contents: read
+jobs:
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { language: csharp, build-mode: none, os: ubuntu-latest }
+          - { language: go, build-mode: autobuild, os: ubuntu-latest }
+          # Java is read without a build. The Kotlin helper (library/native/android) needs the Android SDK and is
+          # not analysed here.
+          - { language: java-kotlin, build-mode: none, os: ubuntu-latest }
+          - { language: javascript-typescript, build-mode: none, os: ubuntu-latest }
+          - { language: python, build-mode: none, os: ubuntu-latest }
+          - { language: rust, build-mode: none, os: ubuntu-latest }
+          - { language: swift, build-mode: manual, os: macos-latest }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+      - if: matrix.language == 'swift'
+        name: Compile the Swift helper
+        run: swiftc -parse-as-library -emit-module -o "$RUNNER_TEMP/AppAttestIdentity.swiftmodule" library/native/apple/AppAttestIdentity.swift
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          category: /language:${{ matrix.language }}
