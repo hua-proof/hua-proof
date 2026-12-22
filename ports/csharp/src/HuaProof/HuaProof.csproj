@@ -3,7 +3,7 @@
     <TargetFrameworks>net10.0</TargetFrameworks>
     <RootNamespace>HuaProof</RootNamespace>
     <AssemblyName>HuaProof</AssemblyName>
-    <Version>0.5.0-rc.0</Version>
+    <Version>0.5.0-rc.1</Version>
     <PackageId>HuaProof</PackageId>
     <Description>Native C# port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust).</Description>
     <PackageTags>identity;verification;signature;ed25519;ml-dsa;post-quantum;trust</PackageTags>

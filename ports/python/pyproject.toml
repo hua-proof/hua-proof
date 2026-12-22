@@ -1,4 +1,4 @@
-# Package card of the Python port. The version follows the reference library (0.5.0-rc.0, written 0.5.0rc0 by the
+# Package card of the Python port. The version follows the reference library (0.5.0-rc.1, written 0.5.0rc1 by the
 # Python convention), and the dependency is the exact version the tests ran with (see requirements.txt).
 [build-system]
 requires = ["setuptools==84.2.1"]
@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hua-proof"
-version = "0.5.0rc0"
+version = "0.5.0rc1"
 description = "Native Python port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
 readme = "README.md"
 requires-python = ">=3.11"

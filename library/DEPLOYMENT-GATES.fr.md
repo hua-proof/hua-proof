@@ -2,7 +2,7 @@
 
 # Portes de validation avant production
 
-**État actuel : version candidate 0.5.0-rc.0, utilisable pour des essais isolés ; aucune validation en production ni certification.**
+**État actuel : version candidate 0.5.0-rc.1, utilisable pour des essais isolés ; aucune validation en production ni certification.**
 
 1. **Environnement réel choisi.** Exécuter depuis une application réelle sur un ordinateur et un téléphone autorisés. Vérifier les versions du système et du navigateur, l'inscription WebAuthn, le comportement hors réseau et après réinstallation. Vérifier que la clé du service vient d'un canal authentifié indépendant du message. Les essais actuels ne fournissent aucune preuve sur Face ID, un vrai téléphone Android ou une clé matérielle.
 2. **Révocation en exploitation.** Mesurer le délai réel de distribution ; tester la perte du serveur, les horloges décalées, l'état ancien et la restauration des sauvegardes. La bibliothèque ne peut pas détecter seule le retour en arrière de toute sa base et de son ancre d'amorçage à la fois. Pour les opérations à risque, fournir un point de confiance séparé avec la version minimale approuvée, et refuser l'action quand ce point ne peut pas être vérifié. Les récepteurs peuvent mettre des délais différents à observer la même révocation.

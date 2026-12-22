@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-# HUA Proof — bibliothèque d'identité vérifiable — version candidate 0.5.0-rc.0
+# HUA Proof — bibliothèque d'identité vérifiable — version candidate 0.5.0-rc.1
 
 Une bibliothèque pour **n'importe quel système qui doit savoir à qui il parle**. Deux systèmes liés se vérifient l'un l'autre : un centre de contrôle et une machine, un serveur et un téléphone, une application et un capteur, un service et un agent. Chacun garde sa propre clé, de préférence dans un objet physique : la puce sécurisée d'un téléphone Android, le TPM d'un ordinateur, le Secure Enclave d'un appareil Apple, une clé de sécurité FIDO2, un module matériel de sécurité (HSM). Aucun des deux ne croit un message sur parole. Chacun vérifie qui l'a signé, pour qui, dans quel but et à quel moment, avec la configuration qu'il tient lui-même.
 

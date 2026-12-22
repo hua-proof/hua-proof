@@ -1,6 +1,6 @@
 **English** · [Français](HARDWARE-ANDROID.fr.md)
 
-# Hardware-bound proof (Android) — release candidate 0.5.0-rc.0
+# Hardware-bound proof (Android) — release candidate 0.5.0-rc.1
 
 WebAuthn presence binds an account, a logical installation key and a local verification; it does not prove that the key is stored in hardware. `createAndroidPresence` is a strict and separate path that establishes it. The existing WebAuthn methods do not show the Android hardware level. There is no automatic fallback. This document details the Android profile; the TPM 2.0, Apple App Attest and FIDO2 profiles, and the rules shared by all four, are in HARDWARE.md.
 

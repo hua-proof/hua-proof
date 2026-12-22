@@ -1,6 +1,6 @@
 [English](SECURITY.md) · **Français**
 
-# Frontières de sécurité — version candidate 0.5.0-rc.0
+# Frontières de sécurité — version candidate 0.5.0-rc.1
 
 ## Ce qu'une preuve établit, et ce qu'elle n'établit pas
 

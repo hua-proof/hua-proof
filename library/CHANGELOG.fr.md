@@ -4,6 +4,18 @@
 
 Chaque version sortie est inscrite ici, la plus récente en premier, avec ce qui change pour ceux qui utilisent la bibliothèque. Les numéros suivent le versionnage sémantique : avant la version 1.0.0, une nouvelle version mineure peut changer l'interface.
 
+## 0.5.0-rc.1
+
+Deuxième version candidate. Rien ne change dans le format des preuves, du magasin ni du journal : les deux versions candidates se lisent l'une l'autre.
+
+- Un guide pour les agents IA et les assistants de programmation, [AGENTS.fr.md](AGENTS.fr.md), livré dans le paquet : quand utiliser la bibliothèque et quand ne pas l'utiliser, dix règles sur lesquelles on se trompe facilement, quatre recettes complètes que la suite d'essais exécute, les valeurs par défaut et leurs bornes.
+- Chaque fonction exportée est décrite dans les déclarations de types (`index.d.ts`, `browser.d.ts`).
+- Une valeur refusée avant toute vérification dit désormais la règle : le corps (des octets, de 1 à 65 536), un identifiant, une durée de validité (avec la valeur reçue et les bornes), le SHA-256 d'un fichier (base64url, 43 caractères, pas de l'hexadécimal).
+- La ligne de journal d'un verdict accepté porte la raison que l'appelant reçoit (`verified_with_fresh_trust`, `artifact_bytes_match_trusted_publisher`, `device_signed_media_bytes`, et les raisons de la bascule planifiée) au lieu de `verified`. Un programme qui filtrait les lignes acceptées du journal sur la raison `verified` en mode géré doit employer les nouveaux mots ; `status` ne change pas.
+- L'exemple `linked-systems` lit la bonne ligne du journal et affiche `true`.
+- Le portage Rust déclare la version dont il a réellement besoin, Rust 1.88.
+- La note d'installation dit ce que npm répond sur un Node.js plus ancien que 24.24, à côté de la commande.
+
 ## 0.5.0-rc.0
 
 Première version candidate.

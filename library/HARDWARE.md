@@ -1,6 +1,6 @@
 **English** · [Français](HARDWARE.fr.md)
 
-# Hardware-bound identity — release candidate 0.5.0-rc.0
+# Hardware-bound identity — release candidate 0.5.0-rc.1
 
 The library's core is universal: Ed25519 and ML-DSA-65 proofs, quorum trust, recovery and the post-quantum switch-over run on any system, in JavaScript and natively in Python, Java, C#, Go and Rust. This document covers the optional layer that proves **where a key lives**: in a secure component that cannot export it. Four attestation profiles exist, one per hardware family. Each is a strict path of its own; none ever falls back to another, nor to plain WebAuthn.
 
