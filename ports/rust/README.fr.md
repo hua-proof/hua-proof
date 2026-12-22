@@ -40,7 +40,7 @@ sont rejoués par les essais de ce port et donnent les mêmes réponses que l'im
 
 ## Installation
 
-Il vous faut Rust 1.85 ou plus récent. Les dépendances sont épinglées à une version exacte, et le fichier `Cargo.lock` est fourni :
+Il vous faut Rust 1.88 ou plus récent. Les dépendances sont épinglées à une version exacte, et le fichier `Cargo.lock` est fourni :
 
 | Crate | Version | Rôle |
 |---|---|---|

@@ -2,7 +2,7 @@
 name = "hua_proof"
 version = "0.5.0-rc.0"
 edition = "2021"
-rust-version = "1.85"
+rust-version = "1.88"
 license = "Apache-2.0"
 authors = ["Richard Kaboré"]
 repository = "https://github.com/hua-proof/hua-proof"

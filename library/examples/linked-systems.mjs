@@ -65,7 +65,7 @@ try {
 
   // 7. Traceability: each side kept one line per verdict, and the centre seals its journal for a third party.
   centreStore.journal.recordIssued(token,{now:t0+14});
-  const sent=centreStore.journal.entries({direction:'issued'})[0], got=machineStore.journal.entries({status:'accepted'})[0];
+  const sent=centreStore.journal.entries({direction:'issued'})[0], got=machineStore.journal.entries({status:'accepted'}).find(e=>e.kind==='managed'&&e.purpose==='command');
   console.log('Journal: the command is the same proof on both sides:',sent.proof===got.proof);
   for(const e of machineStore.journal.entries()) console.log('  machine journal',e.seq,e.kind,e.subject,e.purpose,e.status,e.reason);
   const checkpoint=centreStore.journal.checkpoint(centre,{now:t0+15});
