@@ -24,6 +24,7 @@ Created by Richard Kaboré, licensed under the Apache License 2.0 (see [LICENSE]
 | Install the library in a JavaScript or TypeScript project | [library/README.md](library/README.md), section "Install in your project" |
 | Use it from Python, Java, C#, Go or Rust | The guide of your language: [Python](ports/python/README.md), [Java](ports/java/README.md), [C#](ports/csharp/README.md), [Go](ports/go/README.md), [Rust](ports/rust/README.md) |
 | Use it from any other language | [library/BRIDGE.md](library/BRIDGE.md) |
+| Use the library through an AI agent or a coding assistant | [library/AGENTS.md](library/AGENTS.md) |
 | Find what a function does | [library/API.md](library/API.md) |
 | Know what is guaranteed and what is not | [library/SECURITY.md](library/SECURITY.md) |
 | Report a security problem | [SECURITY.md](SECURITY.md) |

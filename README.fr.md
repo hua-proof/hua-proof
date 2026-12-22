@@ -24,6 +24,7 @@ Créée par Richard Kaboré, sous licence Apache 2.0 (voir [LICENSE](LICENSE) et
 | Installer la bibliothèque dans un projet JavaScript ou TypeScript | [library/README.fr.md](library/README.fr.md), section « Installer dans votre projet » |
 | L'utiliser depuis Python, Java, C#, Go ou Rust | Le guide de votre langage : [Python](ports/python/README.fr.md), [Java](ports/java/README.fr.md), [C#](ports/csharp/README.fr.md), [Go](ports/go/README.fr.md), [Rust](ports/rust/README.fr.md) |
 | L'utiliser depuis n'importe quel autre langage | [library/BRIDGE.fr.md](library/BRIDGE.fr.md) |
+| Utiliser la bibliothèque avec un agent IA ou un assistant de programmation | [library/AGENTS.fr.md](library/AGENTS.fr.md) |
 | Trouver ce que fait une fonction | [library/API.fr.md](library/API.fr.md) |
 | Savoir ce qui est garanti et ce qui ne l'est pas | [library/SECURITY.fr.md](library/SECURITY.fr.md) |
 | Signaler un problème de sécurité | [SECURITY.fr.md](SECURITY.fr.md) |

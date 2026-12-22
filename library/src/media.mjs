@@ -36,7 +36,7 @@ export function verifyMediaCommitment(store,token,{realm,audience,subject,role,s
     if(v.status!=='accepted') return note(v);
     if(!p.body.equals(v.proof.body)) return note(result('refused','media_session_or_digest_mismatch'));
     if(!tx.consume(v.proof,now)) return note(result('refused','already_received'));
-    note(v);
+    note({...v,reason:'device_signed_media_bytes'});   // the journal line carries the reason the caller receives
     return result('accepted','device_signed_media_bytes',{session,sequence,digest:p.hash});
   });
 }

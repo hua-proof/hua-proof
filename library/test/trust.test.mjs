@@ -191,8 +191,10 @@ test('media commitment checks exact bytes, ordering context and device, not huma
   const accepted=verifyMediaCommitment(s,token,want);
   assert.equal(accepted.reason,'device_signed_media_bytes');
   assert.equal(verifyMediaCommitment(s,token,want).reason,'already_received');
+  // The journal line of the accepted commitment carries the reason the caller received (it said "verified" before,
+  // a word the caller never saw).
   assert.deepEqual(s.journal.entries({kind:'media'}).map(e=>e.reason),
-    ['media_session_or_digest_mismatch','media_session_or_digest_mismatch','verified','already_received']);
+    ['media_session_or_digest_mismatch','media_session_or_digest_mismatch',accepted.reason,'already_received']);
   // What the other side sends out of bounds gets a journaled verdict, never an exception.
   const malformed={status:'refused',reason:'media_segment_malformed'};
   for(const patch of [{media:Buffer.alloc(0)},{media:new Uint8Array(8*1024*1024+1)},{sequence:1,previous:'not base64url!'},{sequence:-1},{previous:'x'}])

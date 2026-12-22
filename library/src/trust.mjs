@@ -9,7 +9,9 @@ const serial=value=>JSON.stringify(value);
 const contextHash=value=>digest(Buffer.from(serial(value)));
 const cfgHash=cfg=>contextHash(cfg);
 function int(n,lo,hi,label) {
-  if(!Number.isSafeInteger(n)||n<lo||n>hi) throw new TypeError('invalid '+label);
+  // The message gives the value and the range: "invalid trust lifetime" alone sends the reader to guess the limit.
+  if(!Number.isSafeInteger(n)||n<lo||n>hi)
+    throw new TypeError('invalid '+label+': '+(typeof n==='number'?String(n):typeof n)+' (an integer from '+lo+' to '+hi+' is expected)');
   return n;
 }
 function canonicalBody(body) {
@@ -256,7 +258,8 @@ export function verifyManagedPacket(store,token,input,{now=Date.now()}={}) {
     if(v.status!=='accepted') return note(v);
     if(!tx.consume(v.proof,now)) return note(result('refused','already_received'));
     const {subject,role,purpose,id,body}=v.proof;
-    note(v);
+    // The journal line carries the reason the caller receives, so that the two can be compared word for word.
+    note({...v,reason:'verified_with_fresh_trust'});
     return result('accepted','verified_with_fresh_trust',{subject,role,purpose,audience:input.audience,id,body});
   });
 }

@@ -159,6 +159,7 @@ The decision time never goes back: a step back of at most 30 seconds is evaluate
 
 ## Documents
 
+- [AGENTS.md](AGENTS.md): the page to read first for an AI agent or a coding assistant: when to use the library, the rules that are easy to get wrong, two complete recipes.
 - [API.md](API.md): every exported function in one line, with the guide that explains it.
 - [SECURITY.md](SECURITY.md): guarantees, trust boundaries, operating checklist.
 - [FORMAT.md](FORMAT.md): exact format of the proofs, for an independent implementation.
