@@ -71,9 +71,8 @@ python -m venv .venv
 
 (Sous Linux ou macOS : `.venv/bin/python` au lieu de `.venv\Scripts\python`, ici et dans toutes les commandes plus bas.)
 
-Ce portage n'est pas encore publié sur PyPI. Pour l'utiliser depuis votre propre projet, installer la même dépendance dans
-l'environnement de votre projet, puis rendre le dossier `ports/python` visible de Python : soit donner son chemin complet dans la
-variable d'environnement `PYTHONPATH`, soit copier le dossier `hua_proof` à côté de votre code. Ensuite, `import hua_proof` fonctionne.
+Pour utiliser ce portage depuis votre propre projet, l'installer depuis PyPI : `pip install hua-proof==0.5.0rc0` (une version
+candidate ne s'installe que si sa version est donnée). Ensuite, `import hua_proof` fonctionne.
 
 ## Exemple d'utilisation
 

@@ -85,6 +85,9 @@ test('the guide says the package is not published exactly as long as it is marke
   for(const [name,sentence] of [['README.md','not published on the npm registry yet'],['README.fr.md',"n'est pas encore publié sur le registre npm"]]) {
     const says=read(join(library,name)).includes(sentence);
     assert.equal(says,pkg.private===true,name+': the sentence "'+sentence+'" must be there while the package is private, and gone once it is not');
+    // Any other way of saying it counts too: once the package is public, no sentence of its guide may still say it is not.
+    const anywhere=read(join(library,name)).split(/\r?\n/).filter(line=>/not (yet )?published|pas encore publié/i.test(line)).length;
+    assert.equal(anywhere>0,pkg.private===true,name+': '+anywhere+' line(s) say the package is not published, while "private" is '+(pkg.private===true));
   }
 });
 test('the installation section says what a first user trips on',()=>{

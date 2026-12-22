@@ -49,7 +49,10 @@ test('every document has its French twin and every French document its English o
 test('twins share headings, tables and code examples, and link to each other on their first line',()=>{
   for(const p of english) {
     const en=shape(readFileSync(p,'utf8')), fr=shape(readFileSync(twinOf(p),'utf8'));
-    assert.equal(en.first,'**English** · [Français]('+nameOf(twinOf(p))+')',p);
+    // PyPI and NuGet show these two guides and do not resolve a link to a neighbouring file: there the link is the full address.
+    const shown=/[\\/]ports[\\/](python|csharp)[\\/]README\.md$/.exec(p);
+    const target=shown?'https://github.com/hua-proof/hua-proof/blob/main/ports/'+shown[1]+'/'+nameOf(twinOf(p)):nameOf(twinOf(p));
+    assert.equal(en.first,'**English** · [Français]('+target+')',p);
     assert.equal(fr.first,'[English]('+nameOf(p)+') · **Français**',twinOf(p));
     assert.deepEqual(fr.headings,en.headings,'headings differ: '+p);
     assert.equal(fr.rows,en.rows,'table rows differ: '+p);

@@ -68,13 +68,10 @@ go mod download
 go test ./...
 ```
 
-The module is called `github.com/hua-proof/hua-proof/ports/go` and the package `huaproof`. It is not published yet: no version of it is tagged in the public repository. From another
-module, use it with a `replace` directive pointing to this folder: add these two lines to your `go.mod`, then run `go mod tidy`.
+The module is called `github.com/hua-proof/hua-proof/ports/go` and the package `huaproof`. From another module, add it with:
 
-```
-require github.com/hua-proof/hua-proof/ports/go v0.0.0
-
-replace github.com/hua-proof/hua-proof/ports/go => /path/to/ports/go
+```sh
+go get github.com/hua-proof/hua-proof/ports/go@v0.5.0-rc.0
 ```
 
 ## Usage example

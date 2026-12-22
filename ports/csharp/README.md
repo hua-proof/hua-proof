@@ -1,4 +1,4 @@
-**English** · [Français](README.fr.md)
+**English** · [Français](https://github.com/hua-proof/hua-proof/blob/main/ports/csharp/README.fr.md)
 
 # HuaProof for C# (.NET)
 
@@ -72,10 +72,10 @@ and give the same answers as the reference implementation.
   ML-DSA-65.
 - The exact versions are frozen in the `packages.lock.json` files (`RestorePackagesWithLockFile`).
 
-The port is not published on NuGet yet. In your project file, reference it from the source repository:
+Add the package to your project:
 
-```xml
-<ProjectReference Include="/path/to/ports/csharp/src/HuaProof/HuaProof.csproj" />
+```bash
+dotnet add package HuaProof --version 0.5.0-rc.0
 ```
 
 By default, build outputs go to `ports/csharp/artifacts`. On Windows, choose a

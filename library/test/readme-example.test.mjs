@@ -39,6 +39,10 @@ test('the storage example of the README creates its private folder and keeps the
 test('the shipped tampering example gives one verdict per attempt: refused, accepted, refused, not established',()=>{
   const run=spawnSync(process.execPath,['--no-warnings',fileURLToPath(new URL('../examples/tampering.mjs',import.meta.url))],{encoding:'utf8',timeout:60_000});
   assert.equal(run.status,0,run.stderr);
-  const lines=run.stdout.trim().split(/\r?\n/).map(l=>l.split(/\s+/).slice(0,3).join(' '));
+  const all=run.stdout.trimEnd().split(/\r?\n/);
+  assert.equal(all.length,8,run.stdout);
+  // No line is wider than an ordinary terminal once the explanation is on its own line.
+  for(const l of all) assert.ok(l.length<=150,'line of '+l.length+' characters: '+l);
+  const lines=all.filter(l=>!l.startsWith(' ')).map(l=>l.split(/\s+/).slice(0,3).join(' '));
   assert.deepEqual(lines,['altered refused invalid_signature','genuine accepted verified','replayed refused already_received','impostor not_established unknown_signer']);
 });

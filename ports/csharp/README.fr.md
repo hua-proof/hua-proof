@@ -72,10 +72,10 @@ sont rejoués par les essais de ce port et donnent les mêmes réponses que l'im
   ML-DSA-65.
 - Les versions exactes sont figées dans les fichiers `packages.lock.json` (`RestorePackagesWithLockFile`).
 
-Le portage n'est pas encore publié sur NuGet. Dans le fichier de votre projet, le référencer depuis le dépôt source :
+Ajouter le paquet à votre projet :
 
-```xml
-<ProjectReference Include="/path/to/ports/csharp/src/HuaProof/HuaProof.csproj" />
+```bash
+dotnet add package HuaProof --version 0.5.0-rc.0
 ```
 
 Par défaut, les sorties de compilation vont dans `ports/csharp/artifacts`. Sous Windows, choisissez un

@@ -11,7 +11,7 @@
 
 A library for **any system that must know who it is talking to**. Two linked systems verify each other: a control centre and a machine, a server and a phone, an application and a sensor, a service and an agent. Each keeps its own key, preferably inside a physical object: the secure chip of an Android phone, a computer's TPM, an Apple device's Secure Enclave, a FIDO2 security key, a hardware security module (HSM). Neither takes a message at its word. Each checks who signed it, for whom, for what purpose and when, against the configuration it holds itself.
 
-It is a library, not a service: nothing to start, no account, no central server. It does not depend on any other product. It was created by Richard Kaboré and is licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)): anyone may use it, including commercially. This package is not published yet.
+It is a library, not a service: nothing to start, no account, no central server. It does not depend on any other product. It was created by Richard Kaboré and is licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)): anyone may use it, including commercially.
 
 ## What the library guarantees
 
@@ -40,13 +40,10 @@ The building blocks, all tested:
 
 What you need: Node.js 24.24 or newer. Nothing else: the database (SQLite) is the one built into Node.js.
 
-This package is not published on the npm registry yet. Until it is, build the archive from the source repository, then install that file in your project:
+Install it from the npm registry:
 
 ```bash
-# in the folder "library" of the source repository
-npm pack                                   # writes hua-proof-<version>.tgz in this folder
-# in your own project
-npm install /path/to/hua-proof-<version>.tgz
+npm install hua-proof
 ```
 
 Five things to know before the first run:

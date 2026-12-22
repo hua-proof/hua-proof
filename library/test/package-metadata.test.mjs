@@ -60,3 +60,12 @@ test('the Rust, Python and C# cards carry the version of the library and what a 
   for(const field of ['<PackageId>HuaProof</PackageId>','<Version>'+version+'</Version>','<PackageReadmeFile>README.md</PackageReadmeFile>','<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>','<Description>','<PackageTags>'])
     assert.ok(csharp.includes(field),'HuaProof.csproj: '+field);
 });
+
+// PyPI and NuGet show the guide of the package as it is and do not resolve a link to a neighbouring file:
+// such a link would be dead on the page of the registry.
+test('the guides shown by PyPI and NuGet contain no link to a neighbouring file',()=>{
+  for(const port of ['python','csharp']) {
+    const relative=[...read('../../ports/'+port+'/README.md').matchAll(/\]\(([^)#\s]+)[^)]*\)/g)].map(m=>m[1]).filter(target=>!/^https?:\/\//.test(target));
+    assert.deepEqual(relative,[],'ports/'+port+'/README.md links to '+relative.join(', ')+': write the full address of the repository');
+  }
+});

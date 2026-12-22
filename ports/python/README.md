@@ -1,4 +1,4 @@
-**English** · [Français](README.fr.md)
+**English** · [Français](https://github.com/hua-proof/hua-proof/blob/main/ports/python/README.fr.md)
 
 # Trust core — native Python implementation
 
@@ -71,9 +71,8 @@ python -m venv .venv
 
 (On Linux or macOS: `.venv/bin/python` instead of `.venv\Scripts\python`, here and in every command below.)
 
-This port is not published on PyPI yet. To use it from your own project, install the same dependency in your project's
-environment, then make the folder `ports/python` visible to Python: either give its full path in the environment variable
-`PYTHONPATH`, or copy the folder `hua_proof` next to your code. After that, `import hua_proof` works.
+To use this port from your own project, install it from PyPI: `pip install hua-proof==0.5.0rc0` (a release candidate is
+installed only when its version is given). After that, `import hua_proof` works.
 
 ## Usage example
 

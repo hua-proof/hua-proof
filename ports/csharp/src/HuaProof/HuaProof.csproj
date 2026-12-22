@@ -8,8 +8,6 @@
     <Description>Native C# port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust).</Description>
     <PackageTags>identity;verification;signature;ed25519;ml-dsa;post-quantum;trust</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <!-- This line makes "dotnet pack" produce nothing. It is removed in the commit that publishes the port. -->
-    <IsPackable>false</IsPackable>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <Authors>Richard Kaboré</Authors>
     <Copyright>Copyright 2026 Richard Kaboré</Copyright>

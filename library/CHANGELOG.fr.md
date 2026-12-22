@@ -6,7 +6,7 @@ Chaque version sortie est inscrite ici, la plus récente en premier, avec ce qui
 
 ## 0.5.0-rc.0
 
-Première version candidate. Elle n'est pas encore publiée sur le registre npm.
+Première version candidate.
 
 - Preuve d'origine signée avec Ed25519 (profil 1), avec ML-DSA-65 post-quantique (profil 2), ou avec les deux à la fois (profil 3 : la signature composite de la RFC 10073, acceptée seulement si les deux signatures sont valides ; dans la référence, domaines gérés, présence, récupération, artefacts, médias et module navigateur compris, et dans les cinq ports natifs), avec trois états de verdict : `accepted`, `refused`, `not_established`.
 - Enrôlement à deux preuves, confiance distribuée par quorum, récupération d'un appareil perdu, bascule planifiée d'Ed25519 vers ML-DSA-65 ou vers des clés composites : aucune moitié d'une clé composite ne sert deux fois dans un domaine, et aucune identité ne revient vers un profil plus faible.

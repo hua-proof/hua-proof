@@ -16,8 +16,6 @@ authors = [{ name = "Richard Kaboré" }]
 keywords = ["identity", "verification", "signature", "ed25519", "ml-dsa", "post-quantum", "trust"]
 dependencies = ["cryptography==51.0.1"]
 classifiers = [
-    # This line makes PyPI refuse any upload. It is removed in the commit that publishes the port.
-    "Private :: Do Not Upload",
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",

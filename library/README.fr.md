@@ -11,7 +11,7 @@
 
 Une bibliothèque pour **n'importe quel système qui doit savoir à qui il parle**. Deux systèmes liés se vérifient l'un l'autre : un centre de contrôle et une machine, un serveur et un téléphone, une application et un capteur, un service et un agent. Chacun garde sa propre clé, de préférence dans un objet physique : la puce sécurisée d'un téléphone Android, le TPM d'un ordinateur, le Secure Enclave d'un appareil Apple, une clé de sécurité FIDO2, un module matériel de sécurité (HSM). Aucun des deux ne croit un message sur parole. Chacun vérifie qui l'a signé, pour qui, dans quel but et à quel moment, avec la configuration qu'il tient lui-même.
 
-C'est une bibliothèque, pas un service : rien à démarrer, aucun compte, aucun serveur central. Elle ne dépend d'aucun autre produit. Elle a été créée par Richard Kaboré et elle est sous licence Apache 2.0 (voir [LICENSE](LICENSE) et [NOTICE](NOTICE)) : chacun peut l'utiliser, y compris dans un projet commercial. Ce paquet n'est pas encore publié.
+C'est une bibliothèque, pas un service : rien à démarrer, aucun compte, aucun serveur central. Elle ne dépend d'aucun autre produit. Elle a été créée par Richard Kaboré et elle est sous licence Apache 2.0 (voir [LICENSE](LICENSE) et [NOTICE](NOTICE)) : chacun peut l'utiliser, y compris dans un projet commercial.
 
 ## Ce que la bibliothèque garantit
 
@@ -40,13 +40,10 @@ Les briques, toutes testées :
 
 Ce qu'il faut : Node.js 24.24 ou plus récent. Rien d'autre : la base de données (SQLite) est celle que Node.js contient déjà.
 
-Ce paquet n'est pas encore publié sur le registre npm. En attendant, fabriquer l'archive depuis le dépôt source, puis installer ce fichier dans votre projet :
+L'installer depuis le registre npm :
 
 ```bash
-# in the folder "library" of the source repository
-npm pack                                   # writes hua-proof-<version>.tgz in this folder
-# in your own project
-npm install /path/to/hua-proof-<version>.tgz
+npm install hua-proof
 ```
 
 Cinq choses à savoir avant le premier lancement :

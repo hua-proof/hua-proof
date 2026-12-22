@@ -55,10 +55,10 @@ In your `Cargo.toml`:
 
 ```toml
 [dependencies]
-hua_proof = { path = "/path/to/ports/rust" }
+hua_proof = "0.5.0-rc.0"
 ```
 
-The crate is not published on crates.io yet. On Windows, if compilation fails because of paths that are too long, specify a short build folder, for example `set CARGO_TARGET_DIR=C:\hua-proof\target-rust`.
+On Windows, if compilation fails because of paths that are too long, specify a short build folder, for example `set CARGO_TARGET_DIR=C:\hua-proof\target-rust`.
 
 ## Usage
 
