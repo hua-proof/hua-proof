@@ -50,7 +50,7 @@ Five things to know before the first run:
 
 - **ES modules only.** Your files use `import` (set `"type": "module"` in your `package.json`, or name them `.mjs`). From a CommonJS file, `require('hua-proof')` fails; write `await import('hua-proof')` instead.
 - **A warning at start-up may appear.** Node.js 24.24.0 prints none. Another version may print `ExperimentalWarning: SQLite is an experimental feature`: it still gives that label to the built-in SQLite. Nothing is wrong; `node --no-warnings` hides it.
-- **An older Node.js is refused.** With Node.js older than 24.24, `npm install` only warns (`EBADENGINE`); the library then refuses to load and says which version it needs, instead of working by halves.
+- **An older Node.js is refused.** With Node.js older than 24.24, `npm install hua-proof` stops with `No matching version found for hua-proof@*` (`ETARGET`): while every published version is a release candidate, npm finds none that it may install on that Node.js. Asked for by its exact version, the package installs with a warning (`EBADENGINE`); the library then refuses to load and says which version it needs, instead of working by halves. Update Node.js first.
 - **TypeScript.** The types come with the package (`index.d.ts`, `browser.d.ts`). Your project also needs the Node.js types: `npm install --save-dev @types/node`, and `"types": ["node"]` in the `compilerOptions` of your `tsconfig.json` (recent versions of TypeScript no longer load them by themselves).
 - **Browser.** With a bundler, import `hua-proof/browser`. Without one, serve the file `node_modules/hua-proof/src/browser.mjs` as it is: it imports nothing.
 

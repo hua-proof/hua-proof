@@ -40,7 +40,7 @@ and give the same answers as the reference implementation.
 
 ## Installation
 
-You need Rust 1.85 or newer. The dependencies are pinned to an exact version, and the `Cargo.lock` file is provided:
+You need Rust 1.88 or newer. The dependencies are pinned to an exact version, and the `Cargo.lock` file is provided:
 
 | Crate | Version | Role |
 |---|---|---|
