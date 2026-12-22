@@ -26,12 +26,12 @@ function fields(p) {
   const [,subject,role,purpose,audience,id,issuedAt,expiresAt,body]=p;
   identifier(subject);roleName(role);identifier(purpose);identifier(audience);
   canonicalB64(id,24,24);millis(issuedAt);millis(expiresAt);
-  if(expiresAt<=issuedAt||expiresAt-issuedAt>86_400_000) throw new TypeError('invalid lifetime');
+  if(expiresAt<=issuedAt||expiresAt-issuedAt>86_400_000) throw new TypeError('invalid lifetime: ttlMs from 1 to 86400000 milliseconds (24 hours) is expected');
   return {subject,role,purpose,audience,id,issuedAt,expiresAt,body:canonicalB64(body,1,MAX_PAYLOAD)};
 }
 const header=kid=>({alg:ALG,typ:TYPE,kid});
 function prepare(identity,{purpose,audience,body,now=Date.now(),ttlMs=300_000}) {
-  if(!(body instanceof Uint8Array)||body.length<1||body.length>MAX_PAYLOAD) throw new TypeError('invalid body size');
+  if(!(body instanceof Uint8Array)||body.length<1||body.length>MAX_PAYLOAD) throw new TypeError('invalid body size: the body must be bytes (Uint8Array or Buffer), from 1 to '+MAX_PAYLOAD+' bytes');
   const p=[2,identity.id,identity.role,purpose,audience,nonce(),now,now+ttlMs,Buffer.from(body).toString('base64url')];
   fields(p);
   return encode(header(pqFingerprint(identity.publicKey)))+'.'+encode(p);

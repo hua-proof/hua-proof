@@ -472,9 +472,10 @@ export function verifyAgilePacket(store,token,input,{now=Date.now()}={}) {
     if(v.status!=='accepted') return note(v);
     if(!tx.consume(v.proof,now)) return note(result('refused','already_received'));
     const {subject,role,purpose,id,body}=v.proof;
-    note(v);
-    return result('accepted',v.profile===3?'verified_with_composite':v.profile===2?'verified_with_mldsa65':'verified_with_fresh_trust',
+    const accepted=result('accepted',v.profile===3?'verified_with_composite':v.profile===2?'verified_with_mldsa65':'verified_with_fresh_trust',
       {subject,role,purpose,audience:input.audience,id,body});
+    note({...v,reason:accepted.reason});   // the journal line carries the reason the caller receives
+    return accepted;
   });
 }
 const STOP='profile-emergency-suspension-v1';

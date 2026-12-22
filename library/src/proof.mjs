@@ -14,7 +14,8 @@ const idRE = /^[A-Za-z0-9][A-Za-z0-9._:/@-]{0,127}$/;
 const B64RE = /^[A-Za-z0-9_-]+$/;
 const hash = x => createHash('sha256').update(x).digest('base64url');
 export function identifier(x,label='identifier') {
-  if (typeof x!=='string' || !idRE.test(x)) throw new TypeError('invalid '+label);
+  if (typeof x!=='string' || !idRE.test(x))
+    throw new TypeError('invalid '+label+': 1 to 128 characters among letters, digits and . _ : / @ - are expected, the first one a letter or a digit');
   return x;
 }
 export function roleName(x) { if (!ROLE.has(x)) throw new TypeError('invalid role'); return x; }
@@ -162,7 +163,7 @@ function fields(audit,marker=1) {
   const [,subject,role,purpose,audience,id,issuedAt,expiresAt,encoded]=audit;
   identifier(subject); roleName(role); identifier(purpose,'purpose'); identifier(audience,'audience');
   canonicalB64(id,24,24); millis(issuedAt); millis(expiresAt);
-  if (expiresAt<=issuedAt || expiresAt-issuedAt>MAX_TTL) throw new TypeError('invalid validity interval');
+  if (expiresAt<=issuedAt || expiresAt-issuedAt>MAX_TTL) throw new TypeError('invalid validity interval: ttlMs from 1 to '+MAX_TTL+' milliseconds (24 hours) is expected');
   const body=canonicalB64(encoded,1,MAX_PAYLOAD);
   return {subject,role,purpose,audience,id,issuedAt,expiresAt,body};
 }
@@ -172,7 +173,7 @@ const input = (h,p) => Buffer.from(h+'.'+p,'ascii');
 const MAX_HYBRID_PACKET = 125_000;
 
 function signInputs(identity,{purpose,audience,body,now=Date.now(),ttlMs=300_000,id=nonce()},hybrid=false) {
-  if (!(body instanceof Uint8Array) || body.length<1 || body.length>MAX_PAYLOAD) throw new TypeError('invalid body size');
+  if (!(body instanceof Uint8Array) || body.length<1 || body.length>MAX_PAYLOAD) throw new TypeError('invalid body size: the body must be bytes (Uint8Array or Buffer), from 1 to '+MAX_PAYLOAD+' bytes');
   const kid=hybrid?hybridKid(identity.publicKey):keyFingerprint(identity.publicKey);
   const marker=hybrid?3:1;
   const payload=[marker,identity.id,identity.role,purpose,audience,id,now,now+ttlMs,buf(body).toString('base64url')];

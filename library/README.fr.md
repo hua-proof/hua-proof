@@ -163,6 +163,7 @@ Dans cet exemple, la base est désormais gardée sur le disque, dans le dossier 
 
 ## Documents
 
+- [AGENTS.fr.md](AGENTS.fr.md) : la page à lire en premier pour un agent IA ou un assistant de programmation : quand utiliser la bibliothèque, les règles sur lesquelles on se trompe facilement, deux recettes complètes.
 - [API.fr.md](API.fr.md) : chaque fonction exportée en une ligne, avec le guide qui l'explique.
 - [SECURITY.fr.md](SECURITY.fr.md) : garanties, frontières de confiance, liste d'exploitation.
 - [FORMAT.fr.md](FORMAT.fr.md) : format exact des preuves, pour une implémentation indépendante.

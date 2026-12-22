@@ -6,7 +6,10 @@ import {assessAgilePacket,signForProfile} from './agility.mjs';
 const PURPOSE='release-artifact-v1';
 export function signArtifactManifest(publisher,{realm,audience,artifactId,version,sha256,now=Date.now(),ttlMs=300_000,profile=1}) {
   if(publisher.role!=='service') throw new TypeError('approved publisher role required');
-  identifier(artifactId);identifier(version);canonicalB64(sha256,32,32);
+  identifier(artifactId);identifier(version);
+  // Most tools print a SHA-256 in hexadecimal: the refusal names the field and the form expected.
+  try { canonicalB64(sha256,32,32); }
+  catch { throw new TypeError("invalid sha256: the SHA-256 of the bytes is expected in base64url without padding (43 characters), as createHash('sha256').update(bytes).digest('base64url') gives it"); }
   const body=Buffer.from(JSON.stringify([1,artifactId,version,sha256]));
   return signForProfile(publisher,{realm,audience,purpose:PURPOSE,body,now,ttlMs},profile);
 }
@@ -26,7 +29,7 @@ export function verifyArtifactManifest(store,token,{realm,audience,publisher,art
     // every other proof, it is not consumed. It stays bound to these bytes, this version and its own validity.
     const expected=Buffer.from(JSON.stringify([1,artifactId,version,hash]));
     if(!v.proof.body.equals(expected)) return note(result('refused','artifact_identity_or_digest_mismatch'));
-    note(v);
+    note({...v,reason:'artifact_bytes_match_trusted_publisher'});   // the journal line carries the reason the caller receives
     return result('accepted','artifact_bytes_match_trusted_publisher',{artifactId,version,sha256:hash});
   });
 }
