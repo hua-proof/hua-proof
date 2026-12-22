@@ -11,6 +11,10 @@
 
 A library for **any system that must know who it is talking to**: a control centre and a machine, a server and a phone, an application and a sensor. Each side keeps its own key, preferably inside a physical object, and checks every message against the configuration it holds itself. It is a library, not a service: nothing to start, no account, no central server.
 
+**See it at work, in one minute.** The installation, a verified command, then four attempts to cheat; every answer on screen is the library's own.
+
+https://github.com/user-attachments/assets/c786e4da-63ad-4682-becd-4bb2ee5fbf8e
+
 Created by Richard Kaboré, licensed under the Apache License 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
 
 ## Where to start
