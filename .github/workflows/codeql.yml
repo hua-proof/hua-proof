@@ -30,7 +30,8 @@ jobs:
           - { language: javascript-typescript, build-mode: none, os: ubuntu-latest }
           - { language: python, build-mode: none, os: ubuntu-latest }
           - { language: rust, build-mode: none, os: ubuntu-latest }
-          - { language: swift, build-mode: manual, os: macos-latest }
+          # The Apple-silicon runners were never handed to this job (capacity); the Intel ones are asked instead.
+          - { language: swift, build-mode: manual, os: macos-15-intel }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
