@@ -11,6 +11,10 @@
 
 Une bibliothèque pour **tout système qui doit savoir à qui il parle** : un centre de contrôle et une machine, un serveur et un téléphone, une application et un capteur. Chaque côté garde sa propre clé, de préférence dans un objet physique, et contrôle chaque message d'après la configuration qu'il détient lui-même. C'est une bibliothèque, pas un service : rien à démarrer, aucun compte, aucun serveur central.
 
+**La voir à l'œuvre, en une minute.** L'installation, un ordre vérifié, puis quatre tentatives de tricherie ; chaque réponse à l'écran est celle de la bibliothèque. Le film est en anglais.
+
+https://github.com/user-attachments/assets/c786e4da-63ad-4682-becd-4bb2ee5fbf8e
+
 Créée par Richard Kaboré, sous licence Apache 2.0 (voir [LICENSE](LICENSE) et [NOTICE](NOTICE)).
 
 ## Par où commencer
