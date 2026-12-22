@@ -88,7 +88,7 @@ The exact results of this version, with the number of tests, are in [verificatio
 The library must be usable from any system. It therefore exists in three forms, each proven by a test that runs, not by a promise:
 
 1. **Complete reference in JavaScript/TypeScript** (this folder): every block above, typed (`index.d.ts`).
-2. **Native core in Python, Java, C#, Go and Rust** (folder `ports` of the source repository, each with its own installation guide): Ed25519, ML-DSA-65 and two-signature (profile 3) proofs, replay, clock, quorum-based distributed trust, refusal of weak keys. Each port replays the 91 cases of `vectors/conformance-v1.json`, whose verdicts were produced by the reference. The reference then verifies what the port signed (`npm run conformance`). The common contract is in [../ports/CONTRACT.md](../ports/CONTRACT.md), in the source repository.
+2. **Native core in Python, Java, C#, Go and Rust** (folder `ports` of the source repository, each with its own installation guide): Ed25519, ML-DSA-65 and two-signature (profile 3) proofs, replay, clock, quorum-based distributed trust, refusal of weak keys. Each port replays the 91 cases of `vectors/conformance-v1.json`, whose verdicts were produced by the reference. The reference then verifies what the port signed (`npm run conformance`). The common contract is in [ports/CONTRACT.md](https://github.com/hua-proof/hua-proof/blob/main/ports/CONTRACT.md), in the source repository.
 3. **Universal bridge** (`bin/bridge.mjs`, command `hua-proof-bridge`): any language that can start a process and exchange JSON lines reaches **the whole** library, including hardware attestation, presence, recovery and the switch-over. Private keys never leave the bridge process. See [BRIDGE.md](BRIDGE.md); a ready-to-use Python client is in the folder `ports/bridge/python` of the source repository.
 
 ## 1. Verify the origin of a message
@@ -159,7 +159,7 @@ The decision time never goes back: a step back of at most 30 seconds is evaluate
 
 ## Documents
 
-- [AGENTS.md](AGENTS.md): the page to read first for an AI agent or a coding assistant: when to use the library, the rules that are easy to get wrong, two complete recipes.
+- [AGENTS.md](AGENTS.md): the page to read first for an AI agent or a coding assistant: when to use the library, the rules that are easy to get wrong, four complete recipes.
 - [API.md](API.md): every exported function in one line, with the guide that explains it.
 - [SECURITY.md](SECURITY.md): guarantees, trust boundaries, operating checklist.
 - [FORMAT.md](FORMAT.md): exact format of the proofs, for an independent implementation.
@@ -172,7 +172,7 @@ The decision time never goes back: a step back of at most 30 seconds is evaluate
 - [JOURNAL.md](JOURNAL.md): traceability journal, its three states, its limits and its exact format.
 - [OPERATIONS.md](OPERATIONS.md): health check of an installation, alerts before expiry, watch of the journal, start-up control, and every verdict reason explained with what to do.
 - [verification-results.md](verification-results.md): verification results of this version.
-- [../ports/CONTRACT.md](../ports/CONTRACT.md), in the source repository: common contract of the native implementations.
+- [ports/CONTRACT.md](https://github.com/hua-proof/hua-proof/blob/main/ports/CONTRACT.md), in the source repository: common contract of the native implementations.
 
 ## What is not proven yet
 

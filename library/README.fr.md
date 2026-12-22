@@ -92,7 +92,7 @@ Les résultats exacts de cette version, avec le nombre d'essais, sont dans [veri
 La bibliothèque doit pouvoir servir à n'importe quel système. Elle existe donc sous trois formes, chacune prouvée par un essai qui s'exécute, pas par une promesse :
 
 1. **Référence complète en JavaScript/TypeScript** (ce dossier) : toutes les briques ci-dessus, typées (`index.d.ts`).
-2. **Noyau natif en Python, Java, C#, Go et Rust** (dossier `ports` du dépôt source, chacun avec son guide d'installation) : preuves Ed25519, ML-DSA-65 et à deux signatures (profil 3), rejeu, horloge, confiance distribuée par quorum, refus des clés faibles. Chaque port rejoue les 91 cas de `vectors/conformance-v1.json`, dont les verdicts ont été produits par la référence. La référence vérifie ensuite ce que le port a signé (`npm run conformance`). Le contrat commun est dans [../ports/CONTRACT.fr.md](../ports/CONTRACT.fr.md), dans le dépôt source.
+2. **Noyau natif en Python, Java, C#, Go et Rust** (dossier `ports` du dépôt source, chacun avec son guide d'installation) : preuves Ed25519, ML-DSA-65 et à deux signatures (profil 3), rejeu, horloge, confiance distribuée par quorum, refus des clés faibles. Chaque port rejoue les 91 cas de `vectors/conformance-v1.json`, dont les verdicts ont été produits par la référence. La référence vérifie ensuite ce que le port a signé (`npm run conformance`). Le contrat commun est dans [ports/CONTRACT.fr.md](https://github.com/hua-proof/hua-proof/blob/main/ports/CONTRACT.fr.md), dans le dépôt source.
 3. **Pont universel** (`bin/bridge.mjs`, commande `hua-proof-bridge`) : n'importe quel langage capable de lancer un processus et d'échanger des lignes JSON accède à **toute** la bibliothèque, y compris l'attestation matérielle, la présence, la récupération et la bascule. Les clés privées ne quittent jamais le processus du pont. Voir [BRIDGE.fr.md](BRIDGE.fr.md) ; un client Python prêt à l'emploi est dans le dossier `ports/bridge/python` du dépôt source.
 
 ## 1. Vérifier l'origine d'un message
@@ -163,7 +163,7 @@ Dans cet exemple, la base est désormais gardée sur le disque, dans le dossier 
 
 ## Documents
 
-- [AGENTS.fr.md](AGENTS.fr.md) : la page à lire en premier pour un agent IA ou un assistant de programmation : quand utiliser la bibliothèque, les règles sur lesquelles on se trompe facilement, deux recettes complètes.
+- [AGENTS.fr.md](AGENTS.fr.md) : la page à lire en premier pour un agent IA ou un assistant de programmation : quand utiliser la bibliothèque, les règles sur lesquelles on se trompe facilement, quatre recettes complètes.
 - [API.fr.md](API.fr.md) : chaque fonction exportée en une ligne, avec le guide qui l'explique.
 - [SECURITY.fr.md](SECURITY.fr.md) : garanties, frontières de confiance, liste d'exploitation.
 - [FORMAT.fr.md](FORMAT.fr.md) : format exact des preuves, pour une implémentation indépendante.
@@ -176,7 +176,7 @@ Dans cet exemple, la base est désormais gardée sur le disque, dans le dossier 
 - [JOURNAL.fr.md](JOURNAL.fr.md) : journal de traçabilité, ses trois états, ses limites et son format exact.
 - [OPERATIONS.fr.md](OPERATIONS.fr.md) : bilan de santé d'une installation, alertes avant la panne, veille du journal, contrôle de mise en route, et chaque raison de verdict expliquée avec ce qu'il faut faire.
 - [verification-results.fr.md](verification-results.fr.md) : résultats des vérifications de cette version.
-- [../ports/CONTRACT.fr.md](../ports/CONTRACT.fr.md), dans le dépôt source : contrat commun des implémentations natives.
+- [ports/CONTRACT.fr.md](https://github.com/hua-proof/hua-proof/blob/main/ports/CONTRACT.fr.md), dans le dépôt source : contrat commun des implémentations natives.
 
 ## Ce qui n'est pas encore prouvé
 

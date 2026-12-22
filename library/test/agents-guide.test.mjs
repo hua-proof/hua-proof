@@ -67,7 +67,7 @@ test('the first mistakes of a newcomer are refused with the rule, not with a bar
   assert.throws(()=>createIdentity({id:'Has Space',role:'agent'}),e=>e instanceof TypeError&&/letters, digits/.test(e.message)&&!e.message.includes('Has Space'));
 });
 
-// The page an agent reads first. It is shipped, both recipes run as written, and it says the things the two agents
+// The page an agent reads first. It is shipped, all four recipes run as written, and it says the things the two agents
 // had to guess.
 const guide=read('../AGENTS.md');
 const recipes=[...guide.matchAll(/^```js\n([\s\S]*?)^```$/gm)].map(m=>m[1]);
@@ -127,4 +127,24 @@ test('a digest given in hexadecimal is refused with the name of the field and th
   const hex='a'.repeat(64);
   assert.throws(()=>signArtifactManifest(publisher,{realm:'r',audience:'robot-1',artifactId:'firmware',version:'2.0.0',sha256:hex}),
     e=>e instanceof TypeError&&/sha256/.test(e.message)&&/base64url/.test(e.message)&&/43/.test(e.message));
+});
+
+// An outside audit of the published package: the guide announced "two complete recipes" when the page holds four,
+// and two links of the README pointed above the package, to a file npm does not ship.
+test('the README announces the number of recipes the guide for agents really holds',()=>{
+  const words={en:['zero','one','two','three','four','five','six','seven','eight'],fr:['zéro','une','deux','trois','quatre','cinq','six','sept','huit']};
+  for(const [guide,readme,heading,lang,noun] of [['../AGENTS.md','../README.md','## Recipe ','en',' complete recipes'],['../AGENTS.fr.md','../README.fr.md','## Recette ','fr',' recettes complètes']]) {
+    const count=read(guide).split('\n').filter(line=>line.startsWith(heading)).length;
+    assert.ok(count>=1&&count<words[lang].length,guide+': '+count+' recipes');
+    const announced=read(readme).split('\n').find(line=>line.includes('](AGENTS'));
+    assert.ok(announced.includes(words[lang][count]+noun),readme+' must announce "'+words[lang][count]+noun+'": '+announced);
+  }
+});
+test('no link of a shipped document points outside the package',()=>{
+  const shipped=pkg.files.filter(file=>file.endsWith('.md'));
+  assert.ok(shipped.includes('README.md')&&shipped.includes('AGENTS.md')&&shipped.length>=20);
+  const outside=[];
+  for(const file of shipped) for(const [,target] of read('../'+file).matchAll(/\]\(([^)\s]+)\)/g))
+    if(target.startsWith('../')||target.startsWith('/')) outside.push(file+' -> '+target);
+  assert.deepEqual(outside,[],'a reader of the installed package cannot follow these links');
 });
