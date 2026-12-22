@@ -1,0 +1,118 @@
+{
+  "name": "hua-proof",
+  "version": "0.5.0-rc.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "Richard Kaboré",
+  "homepage": "https://github.com/hua-proof/hua-proof#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hua-proof/hua-proof.git",
+    "directory": "library"
+  },
+  "bugs": {
+    "url": "https://github.com/hua-proof/hua-proof/issues"
+  },
+  "description": "Verifiable identity between linked systems: proofs signed with Ed25519, with ML-DSA-65 or with both together, quorum-based distributed trust, hardware attestation (Android Keystore, TPM 2.0, Apple App Attest, FIDO2), universal bridge for any language",
+  "keywords": [
+    "identity",
+    "verification",
+    "signature",
+    "ed25519",
+    "ml-dsa",
+    "post-quantum",
+    "attestation",
+    "webauthn",
+    "fido2",
+    "tpm",
+    "android-keystore",
+    "app-attest",
+    "trust",
+    "provenance"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=24.24.0"
+  },
+  "bin": {
+    "hua-proof-bridge": "bin/bridge.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./browser": {
+      "types": "./browser.d.ts",
+      "import": "./src/browser.mjs"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "LICENSE",
+    "NOTICE",
+    "src",
+    "bin",
+    "examples",
+    "assets",
+    "vectors",
+    "index.d.ts",
+    "browser.d.ts",
+    "README.md",
+    "README.fr.md",
+    "CHANGELOG.md",
+    "CHANGELOG.fr.md",
+    "API.md",
+    "API.fr.md",
+    "SECURITY.md",
+    "SECURITY.fr.md",
+    "FORMAT.md",
+    "FORMAT.fr.md",
+    "BRIDGE.md",
+    "BRIDGE.fr.md",
+    "TRUST-MANAGED.md",
+    "TRUST-MANAGED.fr.md",
+    "AGILITY.md",
+    "AGILITY.fr.md",
+    "JOURNAL.md",
+    "JOURNAL.fr.md",
+    "OPERATIONS.md",
+    "OPERATIONS.fr.md",
+    "HARDWARE.md",
+    "HARDWARE.fr.md",
+    "HARDWARE-ANDROID.md",
+    "HARDWARE-ANDROID.fr.md",
+    "DEPLOYMENT-GATES.md",
+    "DEPLOYMENT-GATES.fr.md",
+    "verification-results.md",
+    "verification-results.fr.md",
+    "native"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check:types": "tsc --noEmit -p tsconfig.json",
+    "check:advisories": "node tools/check-advisories.mjs",
+    "check:updates": "node tools/check-updates.mjs",
+    "check:publication": "node tools/check-publication.mjs .. --allow-email contact@huaproof.org",
+    "example": "node examples/getting-started.mjs",
+    "example:linked-systems": "node examples/linked-systems.mjs",
+    "example:migration": "node examples/migration.mjs",
+    "conformance": "node --no-warnings tools/verify-port-output.mjs ../ports/python/out/port-output.json ../ports/java/out/port-output.json ../ports/csharp/out/port-output.json ../ports/go/out/port-output.json ../ports/rust/out/port-output.json",
+    "bridge": "node bin/bridge.mjs",
+    "vectors": "node tools/make-conformance-vectors.mjs",
+    "bench:tpm": "node --no-warnings tools/tpm-bench.mjs",
+    "check:browser": "node tools/browser-check.mjs",
+    "check:mutation": "node tools/mutation-check.mjs src/hardware-common.mjs rejectUnless test/hardware-common.test.mjs test/android-hardware.test.mjs test/tpm-hardware.test.mjs test/apple-hardware.test.mjs test/real-attestation.test.mjs test/webauthn-attestation.test.mjs && node tools/mutation-check.mjs src/android-attestation.mjs check test/android-hardware.test.mjs && node tools/mutation-check.mjs src/tpm-attestation.mjs check test/tpm-hardware.test.mjs && node tools/mutation-check.mjs src/apple-attestation.mjs check test/apple-hardware.test.mjs test/real-attestation.test.mjs && node tools/mutation-check.mjs src/webauthn-attestation.mjs check test/webauthn-attestation.test.mjs && node tools/mutation-check.mjs src/journal.mjs check test/journal.test.mjs && node tools/mutation-check.mjs src/hybrid.mjs must test/hybrid.test.mjs && node tools/mutation-check.mjs src/new-profile.mjs must test/new-profile.test.mjs test/agility.test.mjs"
+  },
+  "dependencies": {
+    "@peculiar/asn1-android": "2.11.1",
+    "@peculiar/asn1-schema": "2.11.1",
+    "@peculiar/asn1-x509": "2.11.1",
+    "@simplewebauthn/server": "14.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "fake-indexeddb": "6.2.9",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,29 @@
+[package]
+name = "hua_proof"
+version = "0.5.0-rc.0"
+edition = "2021"
+rust-version = "1.85"
+license = "Apache-2.0"
+authors = ["Richard Kaboré"]
+publish = false
+repository = "https://github.com/hua-proof/hua-proof"
+description = "Native Rust port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
+
+[lib]
+name = "hua_proof"
+path = "src/lib.rs"
+
+[dependencies]
+ed25519-dalek = { version = "=3.0.0", default-features = false, features = ["alloc", "fast", "zeroize"] }
+curve25519-dalek = { version = "=5.1.0", default-features = false, features = ["alloc", "zeroize", "precomputed-tables"] }
+fips204 = { version = "=0.5.2", default-features = false, features = ["ml-dsa-65", "default-rng"] }
+sha2 = "=0.11.3"
+getrandom = "=0.4.4"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

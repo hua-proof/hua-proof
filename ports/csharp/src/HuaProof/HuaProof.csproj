@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <RootNamespace>HuaProof</RootNamespace>
+    <AssemblyName>HuaProof</AssemblyName>
+    <Version>0.5.0-rc.0</Version>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <Authors>Richard Kaboré</Authors>
+    <Copyright>Copyright 2026 Richard Kaboré</Copyright>
+    <PackageProjectUrl>https://github.com/hua-proof/hua-proof</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/hua-proof/hua-proof</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BouncyCastle.Cryptography" Version="[2.7.0]" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The RFC 10073 vector is checked against the raw composite verification, which is not public API. -->
+    <InternalsVisibleTo Include="HuaProof.Tests" />
+  </ItemGroup>
+</Project>

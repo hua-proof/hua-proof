@@ -1,0 +1,16 @@
+<Project>
+  <!-- Build outputs go to a short path by default (Windows path-length limits). Override with
+       dotnet build -artifacts-path <dir> or the HUA_PROOF_ARTIFACTS environment variable. -->
+  <PropertyGroup>
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <ArtifactsPath Condition="'$(ArtifactsPath)' == '' and '$(HUA_PROOF_ARTIFACTS)' != ''">$(HUA_PROOF_ARTIFACTS)</ArtifactsPath>
+    <ArtifactsPath Condition="'$(ArtifactsPath)' == ''">$(MSBuildThisFileDirectory)artifacts</ArtifactsPath>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <NuGetAudit>true</NuGetAudit>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,22 @@
+# Dependencies and build outputs: rebuilt by each toolchain, never committed.
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+target/
+artifacts/
+
+# Private working notes: never committed, never published.
+_prive/
+
+# Local environment and secrets: never committed.
+.env
+.env.*
+*.pem
+*.key
+
+# Editors and operating systems.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3905 @@
+{
+ "format": "hua-proof-journal-vectors-v1",
+ "note": "Verdicts produced by the JavaScript reference; see JOURNAL.md.",
+ "cases": [
+  {
+   "name": "intact up to the latest checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 6,
+    "head": 6,
+    "sealedThrough": 6,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "intact up to an earlier checkpoint, later lines unsealed",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw1LCJlUGZ1Q1BTcTA2aVVPR0ZocnhTdmJDUHlqQjA2bDAtRkF1QWRBNGh2ek1FIiwxODAwMDAwMDAwMDA1LCJsZWRnZXItaG9sZGVyIl0.jJeShwmsn2jlzRUKoEXVByM2UbjIoH5Fnf3el1HfL8AGKmNbj5sjazVVHMVWE-HzIz7irSAypx3JidXDAan1DA",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 6,
+    "head": 6,
+    "sealedThrough": 5,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "consistent chain without a checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": null,
+   "publicKey": null,
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "no_checkpoint",
+    "entries": 6,
+    "head": 6
+   }
+  },
+  {
+   "name": "checkpoint verified with another key",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "eLElN7XR-3x_O_Kw5Y86wVr2vlxjczij848haIaJ7Vs",
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "checkpoint_signature_invalid",
+    "entries": 6,
+    "head": 6
+   }
+  },
+  {
+   "name": "checkpoint moved to another line",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw0LCJ4aGVlMDVRZ2lzQjNYdlkyaC1NR01jUExSUUQ4YTFYUm01RXBtbXh2WUt3IiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "checkpoint_signature_invalid",
+    "entries": 6,
+    "head": 6
+   }
+  },
+  {
+   "name": "checkpoint that is not a checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLXYxIiwia2lkIjoiNEZTdlZMUU91QnZLWmV1dE5HazJ2TEl6SFRSZEpmcXRUTGVGX043cVJGQSJ9.WzEsImF0bGFzLWJhbmsiLCJzZXJ2aWNlIiwiYmFuay1hbGVydCIsInBob25lLWEiLCJraDlXS3VuaXpBaTdxdHNneGIyU2hKSVRfLXZqSExVNCIsMTgwMDAwMDAwMDAwMCwxODAwMDAwMzAwMDAwLCJabWxqZEdsdmJtRnNJSE4wWVhSbGJXVnVkQSJd.r4DWmZIGSDd46ky74vPkasK5qgQwPxe1eF_2jE25xc2tXL6urcJfcGzt6rSnZzBP4366q19bpb-V0SbFeXpLAQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "checkpoint_signature_invalid",
+    "entries": 6,
+    "head": 6
+   }
+  },
+  {
+   "name": "refusal turned into an acceptance",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_altered",
+    "seq": 3
+   }
+  },
+  {
+   "name": "line removed",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "sequence_gap",
+    "seq": 3
+   }
+  },
+  {
+   "name": "two lines swapped",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "sequence_gap",
+    "seq": 2
+   }
+  },
+  {
+   "name": "line attached to another predecessor",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "2fk74cDLVQf5K4qPyV02Pb3sO28Utplsv3qf54RaMRw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "chain_link_mismatch",
+    "seq": 4
+   }
+  },
+  {
+   "name": "time going backwards",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "omZ6a4PigpXEd6XYMKiM6qufYeIaeueaiebzge1Qxc4"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1799999999999,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "GZ3EOmZa7ubKi7A8klqpiRe73BUf3sTu5Ub6VK-tOXc"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "GZ3EOmZa7ubKi7A8klqpiRe73BUf3sTu5Ub6VK-tOXc",
+      "hash": "jL8ea_4yb2Y0wTNML95jc6oDIvYGcoeGDp5SNB-8z_Y"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "jL8ea_4yb2Y0wTNML95jc6oDIvYGcoeGDp5SNB-8z_Y",
+      "hash": "omZ6a4PigpXEd6XYMKiM6qufYeIaeueaiebzge1Qxc4"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "time_reversed",
+    "seq": 4
+   }
+  },
+  {
+   "name": "unknown role",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "hBHLbWO-HQegyeAlFVLaM5vga-a6htY4WO3UHQfvxoY"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "root",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "5PkSrDKR9Tt5MtT497LFSvzEyc5nnj43CWZ7fc4hZEE"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "5PkSrDKR9Tt5MtT497LFSvzEyc5nnj43CWZ7fc4hZEE",
+      "hash": "ukrHYfPkTALWoDM5XRcx5KI-pbv4g8oiG05v71_kQ9E"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ukrHYfPkTALWoDM5XRcx5KI-pbv4g8oiG05v71_kQ9E",
+      "hash": "hBHLbWO-HQegyeAlFVLaM5vga-a6htY4WO3UHQfvxoY"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 4
+   }
+  },
+  {
+   "name": "negative time",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "C1ELx66lNrv-HJeZ8Ln7bQhYW_XppeA4H4iOsDDO5hE"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": -1,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "_FhXYcJnSbisM5nPjJCU4MoGJCcl0xkBT8sjmwriG_E"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "_FhXYcJnSbisM5nPjJCU4MoGJCcl0xkBT8sjmwriG_E",
+      "hash": "hWSOJb6jegBxgPfkdJigxOjvmjRWwhQXMDNTS70ixNo"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "hWSOJb6jegBxgPfkdJigxOjvmjRWwhQXMDNTS70ixNo",
+      "hash": "RgC9nKR2Qf4cSZ8NqK84qXdJI1KC0XWF309lZihWToI"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "RgC9nKR2Qf4cSZ8NqK84qXdJI1KC0XWF309lZihWToI",
+      "hash": "Q5J3SGfP_cVahE4OQnDap_u0iAHHPD-dyamALosqxWk"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "Q5J3SGfP_cVahE4OQnDap_u0iAHHPD-dyamALosqxWk",
+      "hash": "j0C2-v-KgskzstpLZPyhuGxX8xkqw2En9dyAm0x-xNU"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "j0C2-v-KgskzstpLZPyhuGxX8xkqw2En9dyAm0x-xNU",
+      "hash": "C1ELx66lNrv-HJeZ8Ln7bQhYW_XppeA4H4iOsDDO5hE"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 1
+   }
+  },
+  {
+   "name": "profile written as text",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "Sg_f-gaoJBjnimD3OIOnIk1AXhGkf3-pbRKMdG1Z96I"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": "1",
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "-0mUSVFr35VWGz52k1xgL3qV8rH2PWR4db6r1ThOnCc"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "-0mUSVFr35VWGz52k1xgL3qV8rH2PWR4db6r1ThOnCc",
+      "hash": "D17ik52eXAaFnOI65j_dPJMUVQP_h7uya5V01VGbNg8"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "D17ik52eXAaFnOI65j_dPJMUVQP_h7uya5V01VGbNg8",
+      "hash": "PHkSBZNpA0IqX70d4lHJQDIMqKjy48RpOQYirFle1R4"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "PHkSBZNpA0IqX70d4lHJQDIMqKjy48RpOQYirFle1R4",
+      "hash": "C4xxNl83najRujJDHMQ9yqP1pso4yLSqilU-YWXTQNE"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "C4xxNl83najRujJDHMQ9yqP1pso4yLSqilU-YWXTQNE",
+      "hash": "Sg_f-gaoJBjnimD3OIOnIk1AXhGkf3-pbRKMdG1Z96I"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 2
+   }
+  },
+  {
+   "name": "issued status on a received line",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "QxC-hieE7GbMfQ10AJBf_g7G-mRlN6QAoYhyPmfNisk"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "33sEy-MLoOlDnj1pDEtX6OFX157NM_2ZS_MwNWGopSI"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "33sEy-MLoOlDnj1pDEtX6OFX157NM_2ZS_MwNWGopSI",
+      "hash": "tPTvB8qKW3v5rVk2J5LdHssXdPv8uZOmJsY-iZjQ2JA"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "tPTvB8qKW3v5rVk2J5LdHssXdPv8uZOmJsY-iZjQ2JA",
+      "hash": "vFaquaAKkIZG7NcwX_NoRHmmfQrsNvYGjyP_r6Y88Kk"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "vFaquaAKkIZG7NcwX_NoRHmmfQrsNvYGjyP_r6Y88Kk",
+      "hash": "JZI5hKtcHVBV4vVLUP-zoE5rnx2DkmQ2fFONMTEpqiQ"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "JZI5hKtcHVBV4vVLUP-zoE5rnx2DkmQ2fFONMTEpqiQ",
+      "hash": "QxC-hieE7GbMfQ10AJBf_g7G-mRlN6QAoYhyPmfNisk"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 2
+   }
+  },
+  {
+   "name": "identifier with a forbidden character",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "hsi8fqQp2eMVtozvkGh_y51MooGo70i0LWOHgPYIaYE"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "BEB9U7J4-F_SwE5By6f5asxp9Inq7UWopSu0bBp6af0"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "BEB9U7J4-F_SwE5By6f5asxp9Inq7UWopSu0bBp6af0",
+      "hash": "RT4aNYOVe7eB1v8yQ6D3hy1Wy1ZUd3noU97oSmNJHhE"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "RT4aNYOVe7eB1v8yQ6D3hy1Wy1ZUd3noU97oSmNJHhE",
+      "hash": "28eSJzaRHNPaFKU_4G7pIniTD_NvPj5Q0sW8XCS-dv4"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "28eSJzaRHNPaFKU_4G7pIniTD_NvPj5Q0sW8XCS-dv4",
+      "hash": "ATcrs5QDkG_kYP46dbprfafFeeswzzhoJiG8mNdUoPc"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ATcrs5QDkG_kYP46dbprfafFeeswzzhoJiG8mNdUoPc",
+      "hash": "hsi8fqQp2eMVtozvkGh_y51MooGo70i0LWOHgPYIaYE"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 2
+   }
+  },
+  {
+   "name": "full rewrite, caught by the checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "D4HB6-H-j6MVSbp_XcoasnqNzQChhYZj2uexsL8-iN0"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "9J5o_42uCw2KWNSNZFfrLiN-c7e0j4ihbSPtKRzIEo0"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "9J5o_42uCw2KWNSNZFfrLiN-c7e0j4ihbSPtKRzIEo0",
+      "hash": "uLo2tgusQ-qM6uQpzrsS982lZClVioOyYYV1_4ntydE"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "uLo2tgusQ-qM6uQpzrsS982lZClVioOyYYV1_4ntydE",
+      "hash": "zbH6-UrpaCVBVYMGS2H1IelR-x0MdSEuOCTUJn7V7f4"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "zbH6-UrpaCVBVYMGS2H1IelR-x0MdSEuOCTUJn7V7f4",
+      "hash": "D4HB6-H-j6MVSbp_XcoasnqNzQChhYZj2uexsL8-iN0"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "checkpoint_mismatch",
+    "seq": 6
+   }
+  },
+  {
+   "name": "full rewrite, without any checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "D4HB6-H-j6MVSbp_XcoasnqNzQChhYZj2uexsL8-iN0"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "9J5o_42uCw2KWNSNZFfrLiN-c7e0j4ihbSPtKRzIEo0"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "9J5o_42uCw2KWNSNZFfrLiN-c7e0j4ihbSPtKRzIEo0",
+      "hash": "uLo2tgusQ-qM6uQpzrsS982lZClVioOyYYV1_4ntydE"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "uLo2tgusQ-qM6uQpzrsS982lZClVioOyYYV1_4ntydE",
+      "hash": "zbH6-UrpaCVBVYMGS2H1IelR-x0MdSEuOCTUJn7V7f4"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "zbH6-UrpaCVBVYMGS2H1IelR-x0MdSEuOCTUJn7V7f4",
+      "hash": "D4HB6-H-j6MVSbp_XcoasnqNzQChhYZj2uexsL8-iN0"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": null,
+   "publicKey": null,
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "no_checkpoint",
+    "entries": 6,
+    "head": 6
+   }
+  },
+  {
+   "name": "last lines cut, caught by the checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 3,
+     "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "truncated_after_checkpoint",
+    "seq": 3
+   }
+  },
+  {
+   "name": "last lines cut, without any checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 3,
+     "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": null,
+   "publicKey": null,
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "no_checkpoint",
+    "entries": 3,
+    "head": 3
+   }
+  },
+  {
+   "name": "stored end different from the lines",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 4,
+     "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "head_mismatch",
+    "seq": 6
+   }
+  },
+  {
+   "name": "foreign start",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "pRVnH0xBOOELnPHJpdLTPH4lZIlw9rmOESWSMUqc0Us"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "JJ3TW611_V5e07evlT2yLlM44Tnk78zUZEQhX_CkT0k"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "JJ3TW611_V5e07evlT2yLlM44Tnk78zUZEQhX_CkT0k",
+      "hash": "pU5OzPM8kQ0vgo9plNBO2-WoTxcJXohJihgLSuuuRMM"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "pU5OzPM8kQ0vgo9plNBO2-WoTxcJXohJihgLSuuuRMM",
+      "hash": "dkUbVR-LK6btc47UI5yklH6eVNvkO42Q9RTY_bmY-h0"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "dkUbVR-LK6btc47UI5yklH6eVNvkO42Q9RTY_bmY-h0",
+      "hash": "bzw3K1RjRPA7JBtfOadl8dDuIeG02QHGhDwcbBP22T8"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "bzw3K1RjRPA7JBtfOadl8dDuIeG02QHGhDwcbBP22T8",
+      "hash": "a0DFO4kbC0kPRU2Zl64TcgmLuw4WDkVo2o85Zrf_a74"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "a0DFO4kbC0kPRU2Zl64TcgmLuw4WDkVo2o85Zrf_a74",
+      "hash": "pRVnH0xBOOELnPHJpdLTPH4lZIlw9rmOESWSMUqc0Us"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "genesis_mismatch",
+    "seq": 0
+   }
+  },
+  {
+   "name": "checkpoint of another journal",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB",
+    "base": {
+     "seq": 0,
+     "hash": "TP3SxZvFGnn6enDkpSTPkmk3qrUZZg0fwuLM4vmNWkg"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "j2GkF8zizD7rvny7aKZyXXSIdmlAR_2XmM5XsiQolbo"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "TP3SxZvFGnn6enDkpSTPkmk3qrUZZg0fwuLM4vmNWkg",
+      "hash": "5fsUuoySyvcRm5emJxs__WKh4R3-T-05iU33v5m3o_Y"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "5fsUuoySyvcRm5emJxs__WKh4R3-T-05iU33v5m3o_Y",
+      "hash": "x5yy3fDQLUFzEtNpbPCUi8SNwYWzwJblpmgAFnYy3zU"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "x5yy3fDQLUFzEtNpbPCUi8SNwYWzwJblpmgAFnYy3zU",
+      "hash": "eYeAX_VWxYLlTTaKsLhUgrcxg_MwytsXKCPiv5IpNPk"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "eYeAX_VWxYLlTTaKsLhUgrcxg_MwytsXKCPiv5IpNPk",
+      "hash": "XtBxU3LIgT3J-pB-2h7oDblg9pRYeoCx0HbIl8HFMso"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "XtBxU3LIgT3J-pB-2h7oDblg9pRYeoCx0HbIl8HFMso",
+      "hash": "BBj8B55sP3hpe7omREDcfLOMcQlDvdwhXKDYG52qin8"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "BBj8B55sP3hpe7omREDcfLOMcQlDvdwhXKDYG52qin8",
+      "hash": "j2GkF8zizD7rvny7aKZyXXSIdmlAR_2XmM5XsiQolbo"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "checkpoint_for_another_journal",
+    "seq": 6
+   }
+  },
+  {
+   "name": "pruned journal, later checkpoint",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 5,
+     "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 1,
+    "head": 6,
+    "sealedThrough": 6,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "pruned journal, the checkpoint that became its start",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 5,
+     "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw1LCJlUGZ1Q1BTcTA2aVVPR0ZocnhTdmJDUHlqQjA2bDAtRkF1QWRBNGh2ek1FIiwxODAwMDAwMDAwMDA1LCJsZWRnZXItaG9sZGVyIl0.jJeShwmsn2jlzRUKoEXVByM2UbjIoH5Fnf3el1HfL8AGKmNbj5sjazVVHMVWE-HzIz7irSAypx3JidXDAan1DA",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 1,
+    "head": 6,
+    "sealedThrough": 5,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "pruned journal rewritten from a false start",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 5,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "QmT85DC9zvplyRHHwYRKMExYKTonRXJ4mg9lZPFmC5Q"
+    },
+    "entries": [
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU",
+      "hash": "QmT85DC9zvplyRHHwYRKMExYKTonRXJ4mg9lZPFmC5Q"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw1LCJlUGZ1Q1BTcTA2aVVPR0ZocnhTdmJDUHlqQjA2bDAtRkF1QWRBNGh2ek1FIiwxODAwMDAwMDAwMDA1LCJsZWRnZXItaG9sZGVyIl0.jJeShwmsn2jlzRUKoEXVByM2UbjIoH5Fnf3el1HfL8AGKmNbj5sjazVVHMVWE-HzIz7irSAypx3JidXDAan1DA",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "checkpoint_mismatch",
+    "seq": 5
+   }
+  },
+  {
+   "name": "checkpoint older than the retained lines",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw1LCJlUGZ1Q1BTcTA2aVVPR0ZocnhTdmJDUHlqQjA2bDAtRkF1QWRBNGh2ek1FIiwxODAwMDAwMDAwMDA1LCJsZWRnZXItaG9sZGVyIl0.jJeShwmsn2jlzRUKoEXVByM2UbjIoH5Fnf3el1HfL8AGKmNbj5sjazVVHMVWE-HzIz7irSAypx3JidXDAan1DA",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "not_evaluated",
+    "reason": "checkpoint_before_retained_history",
+    "entries": 0,
+    "head": 6
+   }
+  },
+  {
+   "name": "documents signed by a quorum, accepted then refused",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "MHIu-1N1KncsfLh5p4_vmbuh57FGBg3e",
+    "base": {
+     "seq": 0,
+     "hash": "b3b76J96qF90w1WBB58jCwVGvxK8QzYqTcC8n06gtO0"
+    },
+    "head": {
+     "seq": 4,
+     "hash": "oC4XrdPdt485pqHLaTfq8Qg45ACunvWOLIFm-IXsK8Y"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "JVDq8bq91xYNQWitohZtlb6e3HneaJeSQekGBQ_-mKE",
+      "status": "accepted",
+      "reason": "trust_updated",
+      "proof": "MuSFgTP852xszb-H4ox8Eeq7iAPi3DjOVxaYucLnw3U",
+      "prev": "b3b76J96qF90w1WBB58jCwVGvxK8QzYqTcC8n06gtO0",
+      "hash": "wis2uZJreOU648oI7XXEu86WHauaU-R2NCXz0gzc0-8"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "gVTtxm3fyaqIqgGQMR7VsiQCiRHCGzlKMSh9TSpXD6c",
+      "status": "accepted",
+      "reason": "trust_updated",
+      "proof": "iDmJdSHkrnu3pK2uHibph3H495EirgLfJ1qVVoiHE2w",
+      "prev": "wis2uZJreOU648oI7XXEu86WHauaU-R2NCXz0gzc0-8",
+      "hash": "HkwSHV840s-nTBhWLVF_TFCzG59X5FP5NM2OxhdUqzY"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "JVDq8bq91xYNQWitohZtlb6e3HneaJeSQekGBQ_-mKE",
+      "status": "refused",
+      "reason": "trust_rollback",
+      "proof": "B5CrXxMnUnxAHkNpmXIJi7coM8CwKVuAjdO6jJp7OIE",
+      "prev": "HkwSHV840s-nTBhWLVF_TFCzG59X5FP5NM2OxhdUqzY",
+      "hash": "Nd1pcff0YeUEP_RNQ5SdCOux3fGkpp8BR2k72FwH4KM"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "gVTtxm3fyaqIqgGQMR7VsiQCiRHCGzlKMSh9TSpXD6c",
+      "status": "refused",
+      "reason": "trust_rollback",
+      "proof": "1J8Qo-w3F4dGyqd5M4-fqHhPrJciC9N1ytN9g5cezOg",
+      "prev": "Nd1pcff0YeUEP_RNQ5SdCOux3fGkpp8BR2k72FwH4KM",
+      "hash": "oC4XrdPdt485pqHLaTfq8Qg45ACunvWOLIFm-IXsK8Y"
+     }
+    ],
+    "unreadable": [],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIk1ISXUtMU4xS25jc2ZMaDVwNF92bWJ1aDU3RkdCZzNlIiw0LCJvQzRYcmRQZHQ0ODVwcUhMYVRmcThRZzQ1QUN1bnZXT0xJRm0tSVhzSzhZIiwxODAwMDAwMDAwMDAyLCJsZWRnZXItaG9sZGVyIl0.JNd1RJvI7IJopXidKt-e6PcVzPWEhVjmMDNkyiVpN8Pyd0jkb11L6Uu0PR-AEUbZZS3qdULxyM3GMEyCgMCtDg",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 4,
+    "head": 4,
+    "sealedThrough": 4,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "unknown kind of line",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "MHIu-1N1KncsfLh5p4_vmbuh57FGBg3e",
+    "base": {
+     "seq": 0,
+     "hash": "b3b76J96qF90w1WBB58jCwVGvxK8QzYqTcC8n06gtO0"
+    },
+    "head": {
+     "seq": 4,
+     "hash": "rZR_J4cnDxC36qJD-YC-t3-O80ZJfEzmthU0NI9TN_M"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "JVDq8bq91xYNQWitohZtlb6e3HneaJeSQekGBQ_-mKE",
+      "status": "accepted",
+      "reason": "trust_updated",
+      "proof": "MuSFgTP852xszb-H4ox8Eeq7iAPi3DjOVxaYucLnw3U",
+      "prev": "b3b76J96qF90w1WBB58jCwVGvxK8QzYqTcC8n06gtO0",
+      "hash": "wis2uZJreOU648oI7XXEu86WHauaU-R2NCXz0gzc0-8"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "secret-kind",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "gVTtxm3fyaqIqgGQMR7VsiQCiRHCGzlKMSh9TSpXD6c",
+      "status": "accepted",
+      "reason": "trust_updated",
+      "proof": "iDmJdSHkrnu3pK2uHibph3H495EirgLfJ1qVVoiHE2w",
+      "prev": "wis2uZJreOU648oI7XXEu86WHauaU-R2NCXz0gzc0-8",
+      "hash": "xn9jXEfB2-eGOOBI5po6I9UYHiIvjB2cBhrIgVaEfqA"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "JVDq8bq91xYNQWitohZtlb6e3HneaJeSQekGBQ_-mKE",
+      "status": "refused",
+      "reason": "trust_rollback",
+      "proof": "B5CrXxMnUnxAHkNpmXIJi7coM8CwKVuAjdO6jJp7OIE",
+      "prev": "xn9jXEfB2-eGOOBI5po6I9UYHiIvjB2cBhrIgVaEfqA",
+      "hash": "bGuMl9CqcO4WoVtnLXqbbGTBPUeIzhg2foEZ89k-DpU"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "quorum-document",
+      "subject": "atlas",
+      "role": "service",
+      "purpose": "distributed-trust-snapshot-v1",
+      "audience": "atlas",
+      "profile": 1,
+      "kid": "gVTtxm3fyaqIqgGQMR7VsiQCiRHCGzlKMSh9TSpXD6c",
+      "status": "refused",
+      "reason": "trust_rollback",
+      "proof": "1J8Qo-w3F4dGyqd5M4-fqHhPrJciC9N1ytN9g5cezOg",
+      "prev": "bGuMl9CqcO4WoVtnLXqbbGTBPUeIzhg2foEZ89k-DpU",
+      "hash": "rZR_J4cnDxC36qJD-YC-t3-O80ZJfEzmthU0NI9TN_M"
+     }
+    ],
+    "unreadable": [],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIk1ISXUtMU4xS25jc2ZMaDVwNF92bWJ1aDU3RkdCZzNlIiw0LCJvQzRYcmRQZHQ0ODVwcUhMYVRmcThRZzQ1QUN1bnZXT0xJRm0tSVhzSzhZIiwxODAwMDAwMDAwMDAyLCJsZWRnZXItaG9sZGVyIl0.JNd1RJvI7IJopXidKt-e6PcVzPWEhVjmMDNkyiVpN8Pyd0jkb11L6Uu0PR-AEUbZZS3qdULxyM3GMEyCgMCtDg",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 2
+   }
+  },
+  {
+   "name": "profile-3 proofs, accepted, replayed and issued",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "IlhKqocH_k3F3GgQIu4Gj1JNFYxHpnnr",
+    "base": {
+     "seq": 0,
+     "hash": "BL1ICc79HmXvR5W-5vcsIECXLTn2RIyQrQiSRlziIsk"
+    },
+    "head": {
+     "seq": 3,
+     "hash": "oZLwemayATg7RsuxL0qS-LBu_JbIIj8psPf6VEgnLJ4"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 3,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "DeApNuWLKgZ8UeKUXoP_zcctk3F0OAITEwEd74e0jNI",
+      "prev": "BL1ICc79HmXvR5W-5vcsIECXLTn2RIyQrQiSRlziIsk",
+      "hash": "llY1Jn38PKYvJz-32m4lSe5RMdgVi8INcDRlWzr97W8"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 3,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "DeApNuWLKgZ8UeKUXoP_zcctk3F0OAITEwEd74e0jNI",
+      "prev": "llY1Jn38PKYvJz-32m4lSe5RMdgVi8INcDRlWzr97W8",
+      "hash": "iMcLQNwfhFprJgSxa5s-XtFAw66jOBZwmbB2zsIx4ro"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 3,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "P7mRAanipQaWMr_mluIv5CPDY5MSGFfBfjBd1SUFgew",
+      "prev": "iMcLQNwfhFprJgSxa5s-XtFAw66jOBZwmbB2zsIx4ro",
+      "hash": "oZLwemayATg7RsuxL0qS-LBu_JbIIj8psPf6VEgnLJ4"
+     }
+    ],
+    "unreadable": [],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIklsaEtxb2NIX2szRjNHZ1FJdTRHajFKTkZZeEhwbm5yIiwzLCJvWkx3ZW1heUFUZzdSc3V4TDBxUy1MQnVfSmJJSWo4cHNQZjZWRWduTEo0IiwxODAwMDAwMDAwMDAzLCJsZWRnZXItaG9sZGVyIl0.wzzJ4dhrTEyIIOpF7nkitR30jO2E10bncr2snJ_ivlowNGecomGglTMm6nnppW5kfd9HUUPSeoqI8I8HB0azBg",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "intact",
+    "reason": "matches_checkpoint",
+    "entries": 3,
+    "head": 3,
+    "sealedThrough": 3,
+    "signer": "ledger-holder"
+   }
+  },
+  {
+   "name": "unknown profile 4",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "IlhKqocH_k3F3GgQIu4Gj1JNFYxHpnnr",
+    "base": {
+     "seq": 0,
+     "hash": "BL1ICc79HmXvR5W-5vcsIECXLTn2RIyQrQiSRlziIsk"
+    },
+    "head": {
+     "seq": 3,
+     "hash": "RUCI0aTlr7itlbskxiiU0R3-s4kAmNPb4pBYjQg1T9U"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 4,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "DeApNuWLKgZ8UeKUXoP_zcctk3F0OAITEwEd74e0jNI",
+      "prev": "BL1ICc79HmXvR5W-5vcsIECXLTn2RIyQrQiSRlziIsk",
+      "hash": "OEUtsrdPWho3x6b-UZOn06rSvODhTGbi6vBaqmRUiXU"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 3,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "DeApNuWLKgZ8UeKUXoP_zcctk3F0OAITEwEd74e0jNI",
+      "prev": "OEUtsrdPWho3x6b-UZOn06rSvODhTGbi6vBaqmRUiXU",
+      "hash": "qOqeXIbgeVYHNkYsLiEJLa3ruiO1PUv17bPDon6jU0A"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-hybrid",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 3,
+      "kid": "WViZS5Zhr49fuqmg7DOHwYgcc4PhLektGsSPa8APH6E",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "P7mRAanipQaWMr_mluIv5CPDY5MSGFfBfjBd1SUFgew",
+      "prev": "qOqeXIbgeVYHNkYsLiEJLa3ruiO1PUv17bPDon6jU0A",
+      "hash": "RUCI0aTlr7itlbskxiiU0R3-s4kAmNPb4pBYjQg1T9U"
+     }
+    ],
+    "unreadable": [],
+    "complete": true
+   },
+   "checkpoint": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIklsaEtxb2NIX2szRjNHZ1FJdTRHajFKTkZZeEhwbm5yIiwzLCJvWkx3ZW1heUFUZzdSc3V4TDBxUy1MQnVfSmJJSWo4cHNQZjZWRWduTEo0IiwxODAwMDAwMDAwMDAzLCJsZWRnZXItaG9sZGVyIl0.wzzJ4dhrTEyIIOpF7nkitR30jO2E10bncr2snJ_ivlowNGecomGglTMm6nnppW5kfd9HUUPSeoqI8I8HB0azBg",
+   "publicKey": "RfSgZnlPbrfsabmFBl-S7uAZ7JuKOp6odOBig5L-8oY",
+   "expected": {
+    "status": "broken",
+    "reason": "line_malformed",
+    "seq": 1
+   }
+  }
+ ],
+ "invalid": [
+  {
+   "name": "not an object",
+   "export": null
+  },
+  {
+   "name": "unknown format",
+   "export": {
+    "format": "other",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "name": "entries not a list",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": "x",
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "name": "negative head",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": -1,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   }
+  },
+  {
+   "name": "journal identifier too short",
+   "export": {
+    "format": "hua-proof-journal-v1",
+    "id": "abc",
+    "base": {
+     "seq": 0,
+     "hash": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU"
+    },
+    "head": {
+     "seq": 6,
+     "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+    },
+    "entries": [
+     {
+      "seq": 1,
+      "at": 1800000000000,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "wHpyMsoxCHRj_qZGKOTA-G22abpp9OGqpubr2VGAUtU",
+      "hash": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY"
+     },
+     {
+      "seq": 2,
+      "at": 1800000000001,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "already_received",
+      "proof": "nt0YJ9lXXHcxz8Umg2yCfBaMd5wf5RRRRjXoSc9lcjw",
+      "prev": "vkgDp3OpURbkeNgHEFWM0EYemBUcX_bQAUUF2O1-8DY",
+      "hash": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho"
+     },
+     {
+      "seq": 3,
+      "at": 1800000000002,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "other",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "refused",
+      "reason": "wrong_context",
+      "proof": "MwQ_Af8pyeosmAYXYwR7rMHI8CoC9i5oZtjxvJzSHdM",
+      "prev": "3sQVBVhiJyFNZQ4KNqaA3S2dGjTxr2KsvmZgH27_Dho",
+      "hash": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w"
+     },
+     {
+      "seq": 4,
+      "at": 1800000000003,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "_2MOC9I2eR6zf9FbSCPros6aIO-dKguZRMgcF8Z28js",
+      "status": "not_established",
+      "reason": "unknown_signer",
+      "proof": "C8iMQ7ZV8QeYIY0QbCV2m_LkxgMRIWopJveSCMuLh28",
+      "prev": "_sgVZjUBY8NqJTiMAy1TRwB4lC7swkka6bX7AQHad8w",
+      "hash": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw"
+     },
+     {
+      "seq": 5,
+      "at": 1800000000004,
+      "direction": "issued",
+      "kind": "proof",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "issued",
+      "reason": "signed",
+      "proof": "U1TohsZho7zbQ9D86KvL9EyG_NNLzC2Db2aYCGf1AXQ",
+      "prev": "xhee05QgisB3XvY2h-MGMcPLRQD8a1XRm5EpmmxvYKw",
+      "hash": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME"
+     },
+     {
+      "seq": 6,
+      "at": 1800000000006,
+      "direction": "received",
+      "kind": "packet",
+      "subject": "atlas-bank",
+      "role": "service",
+      "purpose": "bank-alert",
+      "audience": "phone-a",
+      "profile": 1,
+      "kid": "4FSvVLQOuBvKZeutNGk2vLIzHTRdJfqtTLeF_N7qRFA",
+      "status": "accepted",
+      "reason": "verified",
+      "proof": "jaqHsRB9zeV4LUhRvDaOgBecnLcTXUB0vBdw8YJNd9k",
+      "prev": "ePfuCPSq06iUOGFhrxSvbCPyjB06l0-FAuAdA4hvzME",
+      "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU"
+     }
+    ],
+    "unreadable": [
+     {
+      "period": 500000,
+      "count": 1
+     }
+    ],
+    "complete": true
+   }
+  }
+ ],
+ "checkpoint": {
+  "token": "eyJhbGciOiJFZDI1NTE5IiwidHlwIjoiaHVhLXByb29mLWNoZWNrcG9pbnQtdjEiLCJraWQiOiJvZXhnWjNubXY1ZGxmMW5NS3QzWEFHYjc0em9ZdzhKWW1OeFBWY2Uta2JvIn0.WzEsIjFqNFBvR3d2Sk4zRFdQQzJKUFdtTm9UR01IVmlDV2JzIiw2LCJZeUNvRGFrQ0lPMXQxZ3hkU1Yyc05qbmpLdmp3NzczbzF4VjJCVGVNc21VIiwxODAwMDAwMDAwMDA3LCJsZWRnZXItaG9sZGVyIl0.9pekkxiC6icMq0HMzp-v3wA_UseZJdUlhTnOEgt_y5R015yoRq_Nwkh3qhZ8ratbk4xWTjYfhH4Lt2G5wiYjBQ",
+  "fields": {
+   "id": "1j4PoGwvJN3DWPC2JPWmNoTGMHViCWbs",
+   "seq": 6,
+   "hash": "YyCoDakCIO1t1gxdSV2sNjnjKvjw773o1xV2BTeMsmU",
+   "at": 1800000000007,
+   "signer": "ledger-holder",
+   "kid": "oexgZ3nmv5dlf1nMKt3XAGb74zoYw8JYmNxPVce-kbo"
+  }
+ }
+}
