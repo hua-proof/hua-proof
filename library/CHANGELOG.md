@@ -4,6 +4,14 @@
 
 Every released version is listed here, the most recent first, with what changes for those who use the library. Version numbers follow semantic versioning: before 1.0.0, a new minor version may change the interface.
 
+## 0.5.0-rc.2
+
+Third release candidate. The code that signs and verifies is the one of 0.5.0-rc.1: what changes is how the packages are built and what the documents say.
+
+- The npm package is built and sent by the public workflow `release.yml` of the repository, and carries a signed statement of the commit it was built from (provenance). `npm audit signatures` checks it.
+- The C# library no longer carries the path of the folder it was built in.
+- The README announces the four recipes of the guide for agents, and none of its links points outside the package.
+
 ## 0.5.0-rc.1
 
 Second release candidate. Nothing changes in the format of the proofs, of the store or of the journal: both candidates read each other.

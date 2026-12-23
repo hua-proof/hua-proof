@@ -4,6 +4,14 @@
 
 Chaque version sortie est inscrite ici, la plus récente en premier, avec ce qui change pour ceux qui utilisent la bibliothèque. Les numéros suivent le versionnage sémantique : avant la version 1.0.0, une nouvelle version mineure peut changer l'interface.
 
+## 0.5.0-rc.2
+
+Troisième version candidate. Le code qui signe et qui vérifie est celui de la 0.5.0-rc.1 : ce qui change est la fabrication des paquets et ce que disent les documents.
+
+- Le paquet npm est fabriqué et envoyé par le flux public `release.yml` du dépôt, et porte une déclaration signée de l'enregistrement dont il est issu (provenance). `npm audit signatures` la contrôle.
+- La bibliothèque C# ne porte plus le chemin du dossier où elle a été construite.
+- Le README annonce les quatre recettes du guide pour les agents, et aucun de ses liens ne sort du paquet.
+
 ## 0.5.0-rc.1
 
 Deuxième version candidate. Rien ne change dans le format des preuves, du magasin ni du journal : les deux versions candidates se lisent l'une l'autre.

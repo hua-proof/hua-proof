@@ -2,7 +2,7 @@
 
 # Validation gates before production
 
-**Current state: release candidate 0.5.0-rc.1, usable for isolated trials; no production validation and no certification.**
+**Current state: release candidate 0.5.0-rc.2, usable for isolated trials; no production validation and no certification.**
 
 1. **Real environment chosen.** Run from a real application on an authorised computer and phone. Check the operating system and browser versions, WebAuthn registration, behaviour offline and after reinstallation. Check that the service key comes through an authenticated channel independent of the message. The current tests give no proof about Face ID, a real Android phone or a hardware key.
 2. **Revocation in operation.** Measure the real distribution delay; test the loss of the server, skewed clocks, an old state and the restoration of backups. The library cannot detect on its own the rollback of its whole database and of its bootstrap anchor at once. For risky operations, provide a separate trust point with the minimum approved version, and refuse the action when that point cannot be checked. Receivers may take different delays to observe the same revocation.

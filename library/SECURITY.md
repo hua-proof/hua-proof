@@ -1,10 +1,14 @@
 **English** · [Français](SECURITY.fr.md)
 
-# Security boundaries — release candidate 0.5.0-rc.1
+# Security boundaries — release candidate 0.5.0-rc.2
 
 ## What a proof establishes, and what it does not
 
 An accepted proof establishes that the expected approved key signed exactly these bytes, for the expected context (subject, role, purpose, recipient), within the allowed time window, and that this proof had never been accepted before. One documented exception: an artifact manifest (`verifyArtifactManifest`) states what the bytes of one version are and is checked each time the artifact is loaded, so it is accepted as often as it is presented, until it expires. It establishes neither the truth of the content, nor civil identity, nor the integrity of the operating system, nor the right to carry out what the message asks. The receiving system checks the rights itself and applies its decision. The unknown (`not_established`) always stays distinct from the proven false (`refused`).
+
+## Where the package comes from
+
+The npm package is built and sent by the public workflow `release.yml` of the [source repository](https://github.com/hua-proof/hua-proof), never from a workstation. The registry publishes with it a signed statement that names the repository, the workflow and the exact commit. In your project, `npm audit signatures` checks this statement; it says where the bytes were built, not that the code is free of defects.
 
 ## Trust anchors
 
