@@ -40,7 +40,7 @@ try {
   const lock=JSON.parse(read('../package-lock.json')).packages;
   const npm=new Map();
   for(const [path,info] of Object.entries(lock)) if(path.startsWith('node_modules/')&&info.version) npm.set(path.slice(path.lastIndexOf('node_modules/')+13)+'@'+info.version,[path.slice(path.lastIndexOf('node_modules/')+13),info.version]);
-  for(const [name,version] of npm.values()) judge('npm',name,version,Object.keys((await fetchJson('https://registry.npmjs.org/'+name.replace('/','%2f'))).versions));
+  for(const [name,version] of npm.values()) judge('npm',name,version,Object.keys((await fetchJson('https://registry.npmjs.org/'+name.replaceAll('/','%2f'))).versions));
   for(const m of read('../../ports/python/requirements.txt').matchAll(/^([A-Za-z0-9_.-]+)==([0-9][^\s\\;]*)/gm))
     judge('PyPI',m[1],m[2],Object.entries((await fetchJson(`https://pypi.org/pypi/${m[1]}/json`)).releases).filter(([,files])=>files.length&&!files.every(f=>f.yanked)).map(([v])=>v));
   // The tool that builds the Python package is pinned in the package card.

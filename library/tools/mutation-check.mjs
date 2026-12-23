@@ -15,7 +15,7 @@ if(original.includes(token+'(true||')) {
   console.error(file+' already holds a neutralised guard, left by a killed run: restore it first');process.exit(2);
 }
 // "$" is legal in a JavaScript name and is an anchor in a pattern: the name is searched as written.
-const literal=token.replace(/\$/g,'\\$');
+const literal=token.replace(/[\\^$.*+?()[\]{}|]/g,'\\$&');
 const call=new RegExp('(?<![\\w$])'+literal+'\\(','g'), definition=new RegExp('(const|function)\\s+'+literal+'\\s*[=(]$');
 const positions=[];
 for(let m;(m=call.exec(original));) if(!definition.test(original.slice(Math.max(0,m.index-20),m.index+token.length+1))) positions.push(m.index);

@@ -26,7 +26,7 @@ const links=text=>[...text.matchAll(/\]\(([^)\s]+)\)/g)].map(m=>m[1]).filter(l=>
 const quotedPaths=text=>[...text.matchAll(/`((?:\.\.\/)*(?:[\w.-]+\/)+[\w.*-]+\.[a-z0-9]+)`/g)].map(m=>m[1]);
 function found(p) {
   if(!p.includes('*')) return existsSync(p);
-  const pattern=new RegExp('^'+p.split(/[\\/]/).at(-1).replace(/[.]/g,'\\.').replace(/\*/g,'.*')+'$');
+  const pattern=new RegExp('^'+p.split(/[\\/]/).at(-1).split('*').map(s=>s.replace(/[\\^$.*+?()[\]{}|]/g,'\\$&')).join('.*')+'$');
   return existsSync(dirname(p))&&readdirSync(dirname(p)).some(n=>pattern.test(n));
 }
 
