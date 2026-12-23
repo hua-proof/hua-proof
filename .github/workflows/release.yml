@@ -1,0 +1,178 @@
+# Publication from this repository, without any stored key: each registry recognises this workflow by the identity GitHub
+# signs for the run (trusted publishing) and hands it a key that lives for minutes. npm and PyPI also publish the signed
+# statement that links the package to the exact commit it was built from.
+# On a pull request that changes a package or this file, only the build runs: tests, packages, release gate. Publishing
+# happens on request only, from main, for the version typed, and waits for the approval of the "release" environment.
+# On npm the version is staged: it stays invisible until an owner approves it with a second factor.
+name: Release
+on:
+  pull_request:
+    branches: [main]
+    paths: ['.github/workflows/release.yml', 'library/**', 'ports/**']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to publish, exactly as written in library/package.json
+        required: true
+        type: string
+      registry:
+        description: Registry
+        required: true
+        type: choice
+        default: all
+        options: [all, npm, pypi, crates, nuget]
+permissions:
+  contents: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    name: Tests and packages
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24.24.0
+          package-manager-cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+      - name: The version asked for is the one of the source, on main
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          ASKED: ${{ inputs.version }}
+        run: |
+          test "$GITHUB_REF" = refs/heads/main || { echo "publish from main only, not from $GITHUB_REF"; exit 1; }
+          written=$(node -p "require('./library/package.json').version")
+          test "$ASKED" = "$written" || { echo "asked for $ASKED, the source says $written"; exit 1; }
+      - name: Library tests, types and known vulnerabilities
+        working-directory: library
+        run: |
+          python -m pip install --disable-pip-version-check -r ../ports/python/requirements.txt
+          npm ci --ignore-scripts
+          npm test
+          npm run check:types
+          npm run check:advisories
+          npm run check:publication
+      - name: Port tests
+        run: |
+          (cd ports/python && python -m unittest discover -s tests)
+          (cd ports/rust && cargo test --locked)
+          (cd ports/csharp && dotnet test tests/HuaProof.Tests.csproj -f net10.0)
+          (cd ports/go && go test ./...)
+      - name: Packages
+        run: |
+          mkdir -p packages/npm packages/pypi packages/nuget packages/crates
+          (cd library && npm pack --pack-destination ../packages/npm)
+          python -m pip install --disable-pip-version-check build==1.6.1
+          python -m build --outdir packages/pypi ports/python
+          dotnet pack ports/csharp/src/HuaProof/HuaProof.csproj -c Release -o packages/nuget
+          (cd ports/rust && cargo package --locked)
+          cp ports/rust/target/package/*.crate packages/crates/
+      - name: Release gate, packages opened and read
+        run: |
+          node library/tools/check-publication.mjs packages --packages --allow-email contact@huaproof.org
+          (cd packages && find . -type f -exec sha256sum {} +)
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: packages
+          path: packages
+          if-no-files-found: error
+          retention-days: 14
+
+  npm:
+    name: Stage on npm
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && (inputs.registry == 'all' || inputs.registry == 'npm')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24.24.0
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages
+          path: packages
+      # A release candidate takes the tag "latest" while no final version exists.
+      - run: npm stage publish ./packages/npm/hua-proof-*.tgz --provenance --access public --tag latest
+
+  pypi:
+    name: Publish on PyPI
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && (inputs.registry == 'all' || inputs.registry == 'pypi')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages
+          path: packages
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
+        with:
+          packages-dir: packages/pypi/
+
+  crates:
+    name: Publish on crates.io
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && (inputs.registry == 'all' || inputs.registry == 'crates')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+        id: auth
+      - run: cargo publish --locked
+        working-directory: ports/rust
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+
+  nuget:
+    name: Publish on NuGet
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && (inputs.registry == 'all' || inputs.registry == 'nuget')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: release
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages
+          path: packages
+      - uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+        id: login
+        with:
+          user: huaproof
+      - run: dotnet nuget push packages/nuget/*.nupkg --source https://api.nuget.org/v3/index.json --api-key "$NUGET_KEY"
+        env:
+          NUGET_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}

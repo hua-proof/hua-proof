@@ -75,7 +75,7 @@ and give the same answers as the reference implementation.
 Add the package to your project:
 
 ```bash
-dotnet add package HuaProof --version 0.5.0-rc.1
+dotnet add package HuaProof --version 0.5.0-rc.2
 ```
 
 By default, build outputs go to `ports/csharp/artifacts`. On Windows, choose a

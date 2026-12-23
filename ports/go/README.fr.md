@@ -71,7 +71,7 @@ go test ./...
 Le module s'appelle `github.com/hua-proof/hua-proof/ports/go` et le paquet `huaproof`. Depuis un autre module, l'ajouter avec :
 
 ```sh
-go get github.com/hua-proof/hua-proof/ports/go@v0.5.0-rc.1
+go get github.com/hua-proof/hua-proof/ports/go@v0.5.0-rc.2
 ```
 
 ## Exemple d'utilisation

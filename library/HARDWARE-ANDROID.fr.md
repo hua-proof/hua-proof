@@ -1,6 +1,6 @@
 [English](HARDWARE-ANDROID.md) · **Français**
 
-# Preuve liée au matériel (Android) — version candidate 0.5.0-rc.1
+# Preuve liée au matériel (Android) — version candidate 0.5.0-rc.2
 
 La présence WebAuthn lie un compte, une clé logique d'installation et une vérification locale ; elle ne prouve pas que la clé est stockée dans le matériel. `createAndroidPresence` est un chemin strict et distinct, qui l'établit. Les méthodes WebAuthn existantes n'affichent pas le niveau matériel Android. Il n'y a aucun repli automatique. Ce document détaille le profil Android ; les profils TPM 2.0, Apple App Attest et FIDO2, ainsi que les règles communes aux quatre, sont dans HARDWARE.fr.md.
 

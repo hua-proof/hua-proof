@@ -1,6 +1,6 @@
 [English](HARDWARE.md) · **Français**
 
-# Identité liée au matériel — version candidate 0.5.0-rc.1
+# Identité liée au matériel — version candidate 0.5.0-rc.2
 
 Le cœur de la bibliothèque est universel. Les preuves Ed25519 et ML-DSA-65, la confiance par quorum, la récupération et la bascule post-quantique fonctionnent sur tout système, en JavaScript et nativement en Python, Java, C#, Go et Rust. Ce document décrit la couche facultative qui prouve **où vit une clé** : dans un composant sécurisé qui ne peut pas l'exporter. Il existe quatre profils d'attestation, un par famille de matériel. Chacun est un chemin strict et séparé ; aucun ne se replie jamais sur un autre, ni sur WebAuthn ordinaire.
 

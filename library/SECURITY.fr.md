@@ -1,10 +1,14 @@
 [English](SECURITY.md) · **Français**
 
-# Frontières de sécurité — version candidate 0.5.0-rc.1
+# Frontières de sécurité — version candidate 0.5.0-rc.2
 
 ## Ce qu'une preuve établit, et ce qu'elle n'établit pas
 
 Une preuve acceptée établit que la clé approuvée attendue a signé exactement ces octets, pour le contexte attendu (sujet, rôle, but, destinataire), dans la fenêtre de temps permise, et que cette preuve n'avait encore jamais été acceptée. Une exception écrite : un manifeste d'artefact (`verifyArtifactManifest`) dit ce que sont les octets d'une version et se contrôle à chaque chargement de l'artefact ; il est donc accepté autant de fois qu'il est présenté, jusqu'à son expiration. Elle n'établit ni la vérité du contenu, ni l'identité civile, ni l'intégrité du système d'exploitation, ni le droit d'exécuter ce que le message demande. Le système qui reçoit vérifie lui-même les droits et applique sa décision. L'inconnu (`not_established`) reste toujours distinct du faux prouvé (`refused`).
+
+## D'où vient le paquet
+
+Le paquet npm est fabriqué et envoyé par le flux public `release.yml` du [dépôt source](https://github.com/hua-proof/hua-proof), jamais depuis un poste de travail. Le registre publie avec lui une déclaration signée qui nomme le dépôt, le flux et l'enregistrement exact. Dans votre projet, `npm audit signatures` contrôle cette déclaration ; elle dit où les octets ont été fabriqués, pas que le code est sans défaut.
 
 ## Ancres de confiance
 
