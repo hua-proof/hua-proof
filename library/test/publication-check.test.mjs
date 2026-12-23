@@ -5,7 +5,22 @@ import {mkdirSync,writeFileSync,readdirSync,readFileSync,statSync} from 'node:fs
 import {spawnSync} from 'node:child_process';
 import {join,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {deflateRawSync,gzipSync} from 'node:zlib';
 import {privateTestDir} from './helpers.mjs';
+
+// The smallest archive a package registry accepts: one local header per file, then the central directory.
+function zip(files,compressed=true) {
+  const local=[], central=[];let at=0;
+  for(const [name,data] of Object.entries(files)) {
+    const n=Buffer.from(name), body=compressed?deflateRawSync(data):data, h=Buffer.alloc(30), c=Buffer.alloc(46);
+    h.writeUInt32LE(0x04034b50,0);h.writeUInt16LE(compressed?8:0,8);h.writeUInt32LE(body.length,18);h.writeUInt32LE(data.length,22);h.writeUInt16LE(n.length,26);
+    c.writeUInt32LE(0x02014b50,0);c.writeUInt16LE(compressed?8:0,10);c.writeUInt32LE(body.length,20);c.writeUInt32LE(data.length,24);c.writeUInt16LE(n.length,28);c.writeUInt32LE(at,42);
+    local.push(h,n,body);central.push(c,n);at+=30+n.length+body.length;
+  }
+  const dir=Buffer.concat(central), end=Buffer.alloc(22);
+  end.writeUInt32LE(0x06054b50,0);end.writeUInt16LE(Object.keys(files).length,8);end.writeUInt16LE(Object.keys(files).length,10);end.writeUInt32LE(dir.length,12);end.writeUInt32LE(at,16);
+  return Buffer.concat([...local,dir,end]);
+}
 
 const tool=fileURLToPath(new URL('../tools/check-publication.mjs',import.meta.url));
 function tree(t,files) {
@@ -55,6 +70,38 @@ test('every kind of private trace is refused',t=>{
     assert.ok(r.stdout.includes(expected),name+' should report: '+expected+'\n'+r.stdout);
   }
 });
+// A compiled library carries the path of its debug file. The gate used to skip every binary file without a word, and
+// one package was sent with the build folder of a workstation inside its DLL.
+test('a workstation path inside a binary file or a package is refused',t=>{
+  const drive='D:'+'\\tmp\\export\\obj\\Lib.pdb', zero=Buffer.from([0,1,2,0]);
+  const narrow=Buffer.concat([zero,Buffer.from(drive),zero]), wide=Buffer.concat([zero,Buffer.from(drive,'utf16le'),zero]);
+  const clean=Buffer.concat([zero,Buffer.from('/_/obj/Lib.pdb'),zero]);
+  const odd=Buffer.concat([zero,Buffer.from([7]),Buffer.from(drive,'utf16le'),zero]);
+  const other=Buffer.concat([zero,Buffer.from('E:'+'\\work\\lib\\obj\\Lib.pdb'),zero]);
+  const cases={'Other.dll':other,'Lib.dll':narrow,'Wide.dll':wide,'Odd.dll':odd,'Lib.nupkg':zip({'lib/Lib.dll':narrow}),'stored.whl':zip({'a/Lib.dll':narrow},false),
+    'lib.tgz':gzipSync(narrow),'nested.jar':zip({'inner.zip':zip({'Lib.dll':narrow})})};
+  for(const [name,bytes] of Object.entries(cases)) {
+    const r=check(tree(t,{[name]:bytes}));
+    assert.equal(r.status,1,name+'\n'+r.stdout);assert.match(r.stdout,/path of a workstation/,name);
+  }
+  for(const [name,bytes] of Object.entries({'Lib.dll':clean,'Lib.nupkg':zip({'lib/Lib.dll':clean}),'lib.tgz':gzipSync(clean)})) {
+    const r=check(tree(t,{[name]:bytes}));
+    assert.equal(r.status,0,name+'\n'+r.stdout);
+  }
+  // The folder of the packages about to be sent holds packages only: no front page is asked of it, but it is not empty.
+  const {dir}=privateTestDir(t);
+  assert.equal(check(dir,'--packages').status,2);
+  writeFileSync(join(dir,'Lib.nupkg'),zip({'lib/Lib.dll':clean}));
+  assert.equal(check(dir,'--packages').status,0);
+  writeFileSync(join(dir,'Bad.nupkg'),zip({'lib/Lib.dll':narrow}));
+  const sent=check(dir,'--packages');
+  assert.equal(sent.status,1,sent.stdout);assert.match(sent.stdout,/2 files checked.*1 finding/);
+  // A package that cannot be read has not been checked: it is reported, never counted as clean.
+  for(const [name,bytes] of Object.entries({'cut.nupkg':zip({'Lib.dll':narrow}).subarray(0,40),'cut.tgz':gzipSync(narrow).subarray(0,20)})) {
+    const r=check(tree(t,{[name]:bytes}));
+    assert.equal(r.status,1,name+'\n'+r.stdout);assert.match(r.stdout,/could not be read/,name);
+  }
+});
 test('the copy of this tool inside the checked tree is not reported, an altered copy is',t=>{
   const own=readFileSync(tool,'utf8');
   assert.equal(check(tree(t,{'library/tools/check-publication.mjs':own})).status,0);
@@ -70,6 +117,12 @@ test('a declared contact address is accepted, a missing licence file is not',t=>
   assert.equal(r.status,1);assert.match(r.stdout,/NOTICE: missing at the root/);
   // The front page in both languages is required too: this bare tree has the English one only.
   assert.match(r.stdout,/README\.fr\.md: missing at the root/);assert.doesNotMatch(r.stdout,/README\.md: missing at the root/);
+});
+// With a directory, the gate walks everything, installed dependencies included, and always failed after npm ci: a check
+// that is always red is no longer read. Without one, it reads the files tracked by git.
+test('the npm command of the gate reads the tracked files, not the installed dependencies',()=>{
+  const {scripts}=JSON.parse(readFileSync(new URL('../package.json',import.meta.url),'utf8'));
+  assert.equal(scripts['check:publication'],'node tools/check-publication.mjs --allow-email contact@huaproof.org');
 });
 // A mutation check killed half-way leaves one guard switched off in a source file: it happened once, and nothing said so.
 test('no source file holds a guard neutralised by an interrupted mutation check',t=>{

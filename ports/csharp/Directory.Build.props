@@ -11,6 +11,11 @@
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Deterministic>true</Deterministic>
+    <!-- The compiler writes the path of the debug file into the library: replaced, so that no package carries the
+         folders of the computer that built it. The path is normalised first: one written with other slashes, or a
+         relative one, would not be recognised and would stay in the library. Only the published library: the tests
+         find the shared vectors from the real path of their own source. -->
+    <PathMap Condition="'$(MSBuildProjectName)' == 'HuaProof'">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(ArtifactsPath)'))=/_/artifacts,$(MSBuildThisFileDirectory)=/_/</PathMap>
     <NuGetAudit>true</NuGetAudit>
   </PropertyGroup>
 </Project>
