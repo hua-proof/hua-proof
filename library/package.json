@@ -99,7 +99,7 @@
     "check:types": "tsc --noEmit -p tsconfig.json",
     "check:advisories": "node tools/check-advisories.mjs",
     "check:updates": "node tools/check-updates.mjs",
-    "check:publication": "node tools/check-publication.mjs .. --allow-email contact@huaproof.org",
+    "check:publication": "node tools/check-publication.mjs --allow-email contact@huaproof.org",
     "example": "node examples/getting-started.mjs",
     "example:tampering": "node examples/tampering.mjs",
     "example:linked-systems": "node examples/linked-systems.mjs",

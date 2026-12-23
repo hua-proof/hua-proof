@@ -27,7 +27,7 @@ const nonceN=n=>b64(Buffer.alloc(24,n));
 const pay=(n,extra='')=>'[1,"atlas-synthetic","service","door-command","lock-17","'+nonceN(n)+'",'+T+','+(T+60000)+',"'+b64('x')+'"'+extra+']';
 const v1Raw=[ // [header JSON text, payload JSON text] signed with the real issuer key
   [hdr(issuer.kid),pay(100)],
-  [hdr(issuer.kid).replace('{','{ '),pay(101)],
+  ['{ '+hdr(issuer.kid).slice(1),pay(101)],
   ['{"typ":"hua-proof-v1","alg":"Ed25519","kid":"'+issuer.kid+'"}',pay(102)],
   ['{"alg":"Ed25519","typ":"hua-proof-v1","kid":"'+issuer.kid+'","x":1}',pay(103)],
   ['{"alg":"Ed25519","typ":"hua-proof-v1","kid":"'+issuer.kid+'","kid":"'+issuer.kid+'"}',pay(104)],
@@ -40,7 +40,7 @@ const v1Raw=[ // [header JSON text, payload JSON text] signed with the real issu
   [hdr(issuer.kid),pay(111).replace(String(T+60000),'9007199254740993')],
   [hdr(issuer.kid),pay(112).replace(String(T),'-0')],
   [hdr(issuer.kid),pay(113,',null')],
-  [hdr(issuer.kid),pay(114).replace(']','] ')],
+  [hdr(issuer.kid),pay(114).slice(0,-1)+'] '],
   [hdr(issuer.kid),'{"0":1}'],
   [hdr(issuer.kid),pay(115).replace('"'+b64('x')+'"','"'+b64('x')+'=="')],
   [hdr(issuer.kid),pay(116).replace('"'+nonceN(116)+'"','"'+b64(Buffer.alloc(23,1))+'"')],
