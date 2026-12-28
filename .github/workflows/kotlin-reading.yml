@@ -56,6 +56,7 @@ jobs:
         with:
           category: /language:kotlin-android
           upload: never
+          upload-database: false
           output: ${{ runner.temp }}/results
       - name: Judge the reading
         run: xargs node .github/reading/report.mjs .github/kotlin-reading/planted.json "$CONTENT" "$RUNNER_TEMP/results/java.sarif" - < "$RUNNER_TEMP/files"
