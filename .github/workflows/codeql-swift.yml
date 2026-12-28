@@ -2,15 +2,16 @@
 # are often not handed to a job at all (capacity). So this analysis runs when a Swift file changes, every week, and
 # on request, instead of on every change to the repository: the Swift code is analysed exactly as often as it
 # changes, and a missing runner no longer marks unrelated commits as failed. The image is pinned: CodeQL does not
-# read Swift on the newest macOS and Xcode. Actions are pinned to an exact commit.
+# read Swift on the newest macOS and Xcode. Actions are pinned to an exact commit. As long as no Apple runner is handed
+# to it, the helper is read on Linux by swift-reading.yml, whose stand-ins and planted faults are not analysed here.
 name: CodeQL (Swift)
 on:
   push:
     branches: [main]
-    paths: ['**/*.swift']
+    paths: ['**/*.swift', '!.github/swift-reading/**']
   pull_request:
     branches: [main]
-    paths: ['**/*.swift']
+    paths: ['**/*.swift', '!.github/swift-reading/**']
   schedule:
     - cron: '23 3 * * 1'
   workflow_dispatch:

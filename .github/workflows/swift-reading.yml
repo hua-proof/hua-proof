@@ -1,0 +1,50 @@
+# Security reading of the Swift helper on a Linux runner. The full analysis (codeql-swift.yml) needs an Apple runner, and
+# GitHub does not hand one to this repository yet. Meanwhile the helper is read here, every week and whenever a Swift file
+# changes, by CodeQL 2.15.5, a version that still reads Swift on Linux. What this reading is worth, and not more:
+# - its rules are those of that version, not the latest ones;
+# - two of Apple's frameworks do not exist on Linux: stand-ins with the same interface replace them, so this is neither a
+#   build with Apple's tools nor a test on a device;
+# - faults planted next to the helper have to be caught, or the reading is refused (.github/swift-reading/report.mjs).
+# The tool is checked against its SHA-256, the container is pinned, and it runs without network.
+name: Swift reading
+on:
+  push:
+    branches: [main]
+    paths: ['**/*.swift', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
+  pull_request:
+    branches: [main]
+    paths: ['**/*.swift', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
+  schedule:
+    - cron: '53 3 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  read:
+    name: Read the Swift helper
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TOOL: https://github.com/github/codeql-action/releases/download/codeql-bundle-v2.15.5/codeql-bundle-linux64.tar.gz
+      TOOL_SHA256: 1697d5d3332200c3a15c8155d7db8d1584d41452dc6005079ba576449576cdb7
+      SWIFT: swift:5.9.1@sha256:5b17173ed09cf9eeb484c8d125ddbd9287bb64896430c060ad397c0d8618d299
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The report refuses a worthless reading
+        run: node --test .github/swift-reading/report.test.mjs
+      - name: Fetch the tool and check it
+        run: |
+          mkdir "$RUNNER_TEMP/reading"
+          curl -sSfL --retry 3 -o "$RUNNER_TEMP/tool.tar.gz" "$TOOL"
+          echo "$TOOL_SHA256  $RUNNER_TEMP/tool.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/tool.tar.gz" -C "$RUNNER_TEMP/reading"
+      - name: Read the helper, then the helper with planted faults
+        run: |
+          docker pull --quiet "$SWIFT"
+          docker run --rm --network none -v "$GITHUB_WORKSPACE:/repository:ro" -v "$RUNNER_TEMP/reading:/work" "$SWIFT" bash /repository/.github/swift-reading/read.sh /repository /work
+      - name: Judge the reading
+        run: |
+          git ls-files -- '*.swift' ':!.github/swift-reading/' > "$RUNNER_TEMP/swift-files"
+          xargs node .github/swift-reading/report.mjs "$RUNNER_TEMP/reading/results" < "$RUNNER_TEMP/swift-files"
