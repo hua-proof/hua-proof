@@ -178,7 +178,7 @@ The decision time never goes back: a step back of at most 30 seconds is evaluate
 
 The tests run the real cryptography. The hardware profiles are also checked on genuine data: a real software TPM 2.0 (`npm run bench:tpm`), a genuine Apple App Attest attestation and a genuine Android Keystore chain from a Pixel phone. Still to be done, because each needs equipment that this machine does not have:
 
-- the acceptance test on two Android phones (one with StrongBox, with the application's signing certificate) and the compilation of the Kotlin module;
+- the acceptance test on two Android phones (one with StrongBox, with the application's signing certificate), with the Kotlin module in a real application: here it is only compiled against the Android 35 platform, by a public workflow of the repository;
 - the compilation of the Swift module and its test on an iPhone;
 - a hardware TPM, a FIDO2 security key and a Windows Hello PC.
 

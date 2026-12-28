@@ -24,8 +24,8 @@ jobs:
         include:
           - { language: csharp, build-mode: none }
           - { language: go, build-mode: autobuild }
-          # Java is read without a build. The Kotlin helper (library/native/android) needs the Android SDK and is
-          # not analysed here.
+          # Java is read without a build. The Kotlin helper (library/native/android) needs the Android SDK: it is
+          # compiled and read by its own workflow, kotlin-reading.yml.
           - { language: java-kotlin, build-mode: none }
           - { language: javascript-typescript, build-mode: none }
           - { language: python, build-mode: none }

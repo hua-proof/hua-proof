@@ -182,7 +182,7 @@ Dans cet exemple, la base est désormais gardée sur le disque, dans le dossier 
 
 Les essais exécutent la vraie cryptographie. Les profils matériels sont aussi vérifiés sur des données authentiques : un vrai TPM 2.0 logiciel (`npm run bench:tpm`), une véritable attestation Apple App Attest et une véritable chaîne Android Keystore d'un téléphone Pixel. Il reste à faire ce qui exige un matériel absent de cette machine :
 
-- la recette sur deux téléphones Android (dont un avec StrongBox, avec le certificat de signature de l'application) et la compilation du module Kotlin ;
+- la recette sur deux téléphones Android (dont un avec StrongBox, avec le certificat de signature de l'application), le module Kotlin étant dans une vraie application : ici, il est seulement compilé avec la plateforme Android 35, par un flux public du dépôt ;
 - la compilation du module Swift et son essai sur un iPhone ;
 - un TPM matériel, une clé de sécurité FIDO2 et un PC Windows Hello.
 
