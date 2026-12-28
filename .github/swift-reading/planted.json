@@ -1,0 +1,9 @@
+{
+  "file": "Planted.swift",
+  "leastRules": 28,
+  "caught": {
+    "swift/cleartext-storage-preferences": 1,
+    "swift/cleartext-logging": 2,
+    "swift/weak-sensitive-data-hashing": 1
+  }
+}

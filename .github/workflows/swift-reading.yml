@@ -4,16 +4,16 @@
 # - its rules are those of that version, not the latest ones;
 # - two of Apple's frameworks do not exist on Linux: stand-ins with the same interface replace them, so this is neither a
 #   build with Apple's tools nor a test on a device;
-# - faults planted next to the helper have to be caught, or the reading is refused (.github/swift-reading/report.mjs).
+# - faults planted next to the helper have to be caught, or the reading is refused (.github/reading/report.mjs).
 # The tool is checked against its SHA-256, the container is pinned, and it runs without network.
 name: Swift reading
 on:
   push:
     branches: [main]
-    paths: ['**/*.swift', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
+    paths: ['**/*.swift', '.github/reading/**', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
   pull_request:
     branches: [main]
-    paths: ['**/*.swift', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
+    paths: ['**/*.swift', '.github/reading/**', '.github/swift-reading/**', '.github/workflows/swift-reading.yml']
   schedule:
     - cron: '53 3 * * 1'
   workflow_dispatch:
@@ -33,7 +33,7 @@ jobs:
         with:
           persist-credentials: false
       - name: The report refuses a worthless reading
-        run: node --test .github/swift-reading/report.test.mjs
+        run: node --test .github/reading/report.test.mjs
       - name: Fetch the tool and check it
         run: |
           mkdir "$RUNNER_TEMP/reading"
@@ -47,4 +47,7 @@ jobs:
       - name: Judge the reading
         run: |
           git ls-files -- '*.swift' ':!.github/swift-reading/' > "$RUNNER_TEMP/swift-files"
-          xargs node .github/swift-reading/report.mjs "$RUNNER_TEMP/reading/results" < "$RUNNER_TEMP/swift-files"
+          results=$RUNNER_TEMP/reading/results
+          for content in planted helper; do
+            xargs node .github/reading/report.mjs .github/swift-reading/planted.json $content "$results/$content.sarif" "$results/$content.errors" < "$RUNNER_TEMP/swift-files"
+          done

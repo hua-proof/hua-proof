@@ -1,0 +1,11 @@
+{
+  "file": "Planted.kt",
+  "leastRules": 120,
+  "caught": {
+    "java/sensitive-log": 1,
+    "java/android/cleartext-storage-shared-prefs": 1,
+    "java/potentially-weak-cryptographic-algorithm": 1,
+    "java/weak-cryptographic-algorithm": 1,
+    "java/insecure-trustmanager": 1
+  }
+}
