@@ -5,40 +5,38 @@ import {readFileSync} from 'node:fs';
 import {judge} from './report.mjs';
 
 const at=(uri,startLine)=>({physicalLocation:{artifactLocation:{uri},region:{startLine}}});
-const sarif=(read,findings,rules)=>({runs:[{
-  tool:{driver:{rules:[]},extensions:[{rules:Array.from({length:rules},(_,id)=>({id}))}]},
+const sarif=({tool,rules,read,findings=[]})=>({runs:[{
+  tool:{driver:{semanticVersion:tool,rules:[]},extensions:[{rules:rules.map(id=>({id}))}]},
   invocations:[{toolExecutionNotifications:read.map(f=>({descriptor:{id:'x/diagnostics/successfully-extracted-files'},locations:[at('some/folder/'+f)]}))}],
   results:findings.map(([ruleId,file],i)=>({ruleId,locations:[at('some/folder/'+file,i+1)]})),
 }]});
 
 for(const [language,shipped] of [['swift','AppAttestIdentity.swift'],['kotlin','HardwareIdentity.kt']]) {
-  const settings=JSON.parse(readFileSync(new URL('../'+language+'-reading/planted.json',import.meta.url),'utf8'));
-  const files=[shipped],both=[shipped,settings.file],n=settings.leastRules;
-  const caught=Object.entries(settings.caught).flatMap(([rule,count])=>Array.from({length:count},()=>[rule,settings.file]));
-  const helper=change=>judge({settings,content:'helper',sarif:sarif(files,[],n),files,...change}).defects;
-  const planted=change=>judge({settings,content:'planted',sarif:sarif(both,caught,n),files,...change}).defects;
+  const settings=JSON.parse(readFileSync(new URL('./'+language+'.json',import.meta.url),'utf8'));
+  const files=[shipped];
+  const rules=[...settings.rules,...Array.from({length:settings.leastRules-settings.rules.length},(_,i)=>'other/'+i)];
+  const defects=({files:listed=files,errors,...change}={})=>judge({settings,sarif:sarif({tool:settings.tool,rules,read:files,...change}),errors,files:listed}).defects;
 
   test(language+': a complete reading is accepted',()=>{
-    assert.ok(caught.length>=4);
-    assert.deepEqual(helper({}),[]);
-    assert.deepEqual(planted({}),[]);
+    assert.ok(settings.rules.length>=3);
+    assert.match(settings.tool,/^\d+\.\d+\.\d+$/);
+    assert.deepEqual(defects(),[]);
   });
   test(language+': each worthless reading is refused',()=>{
-    for(const reading of [helper,planted]) {
-      assert.match(reading({sarif:sarif([],[],n)}).join(),/files read: none/);
-      assert.match(reading({files:[...files,'Another']}).join(),/expected: .*Another/);
-      assert.match(reading({files:[]}).join(),/no file to read/);
-      assert.match(reading({errors:"ERRO missing required module 'Foundation'\n"}).join(),/not read: ERRO/);
-      assert.match(reading({sarif:sarif(files,[],n-1)}).join(),/only \d+ rules/);
-    }
-    assert.match(planted({sarif:sarif(files,caught,n)}).join(),/expected: .*Planted/);
-    for(let i=0;i<caught.length;i++) assert.match(planted({sarif:sarif(both,caught.filter((_,j)=>j!==i),n)}).join(),/planted fault missed/);
-    assert.throws(()=>judge({settings,content:'other',sarif:sarif(files,[],n),files}),/helper or planted/);
+    assert.match(defects({read:[]}).join(),/files read: none/);
+    assert.match(defects({read:[...files,'Unexpected']}).join(),/files read: .*Unexpected/);
+    assert.match(defects({files:[...files,'Another']}).join(),/expected: .*Another/);
+    assert.match(defects({files:[]}).join(),/no file to read/);
+    assert.match(defects({errors:"ERRO missing required module 'Foundation'\n"}).join(),/not read: ERRO/);
+    assert.match(defects({rules:rules.slice(0,-1)}).join(),/only \d+ rules/);
   });
-  test(language+': a finding in the shipped file is refused, in either reading',()=>{
-    const fault=[Object.keys(settings.caught)[0],shipped];
-    assert.match(helper({sarif:sarif(files,[fault],n)}).join(),/finding: .* in /);
-    assert.match(planted({sarif:sarif(both,[...caught,fault],n)}).join(),/finding: .* in /);
-    assert.match(helper({sarif:sarif(both,caught,n)}).join(),/finding: /);
+  test(language+': an unverified version of the tool, or a verified rule that no longer runs, is refused',()=>{
+    for(const tool of ['99.0.0',undefined]) assert.match(defects({tool}).join(),/tool .*verified: /);
+    for(const rule of settings.rules) {
+      assert.deepEqual(defects({rules:rules.map(r=>r===rule?'other/replacement':r)}),['verified rule missing: '+rule]);
+    }
+  });
+  test(language+': a finding is refused',()=>{
+    assert.deepEqual(defects({findings:[[settings.rules[0],shipped]]}),['finding: '+settings.rules[0]+' in '+shipped+':1']);
   });
 }

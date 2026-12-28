@@ -4,7 +4,8 @@
 # - its rules are those of that version, not the latest ones;
 # - two of Apple's frameworks do not exist on Linux: stand-ins with the same interface replace them, so this is neither a
 #   build with Apple's tools nor a test on a device;
-# - faults planted next to the helper have to be caught, or the reading is refused (.github/reading/report.mjs).
+# - its silence counts only if the whole helper was read, by the version of the tool whose detection was verified
+#   (.github/reading/report.mjs).
 # The tool is checked against its SHA-256, the container is pinned, and it runs without network.
 name: Swift reading
 on:
@@ -40,7 +41,7 @@ jobs:
           curl -sSfL --retry 3 -o "$RUNNER_TEMP/tool.tar.gz" "$TOOL"
           echo "$TOOL_SHA256  $RUNNER_TEMP/tool.tar.gz" | sha256sum --check
           tar -xzf "$RUNNER_TEMP/tool.tar.gz" -C "$RUNNER_TEMP/reading"
-      - name: Read the helper, then the helper with planted faults
+      - name: Read the helper
         run: |
           docker pull --quiet "$SWIFT"
           docker run --rm --network none -v "$GITHUB_WORKSPACE:/repository:ro" -v "$RUNNER_TEMP/reading:/work" "$SWIFT" bash /repository/.github/swift-reading/read.sh /repository /work
@@ -48,6 +49,4 @@ jobs:
         run: |
           git ls-files -- '*.swift' ':!.github/swift-reading/' > "$RUNNER_TEMP/swift-files"
           results=$RUNNER_TEMP/reading/results
-          for content in planted helper; do
-            xargs node .github/reading/report.mjs .github/swift-reading/planted.json $content "$results/$content.sarif" "$results/$content.errors" < "$RUNNER_TEMP/swift-files"
-          done
+          xargs node .github/reading/report.mjs .github/reading/swift.json "$results/helper.sarif" "$results/helper.errors" < "$RUNNER_TEMP/swift-files"

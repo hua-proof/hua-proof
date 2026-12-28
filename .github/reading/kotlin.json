@@ -1,0 +1,11 @@
+{
+  "tool": "2.27.7",
+  "leastRules": 120,
+  "rules": [
+    "java/sensitive-log",
+    "java/android/cleartext-storage-shared-prefs",
+    "java/potentially-weak-cryptographic-algorithm",
+    "java/weak-cryptographic-algorithm",
+    "java/insecure-trustmanager"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "tool": "2.15.5",
+  "leastRules": 28,
+  "rules": [
+    "swift/cleartext-storage-preferences",
+    "swift/cleartext-logging",
+    "swift/weak-sensitive-data-hashing"
+  ]
+}
